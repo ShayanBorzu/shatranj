@@ -104,6 +104,34 @@ public sealed class PuzzleService
             puzzle.HintFa);
     }
 
+    public PuzzleSolutionResponse? RevealSolution(string id)
+    {
+        if (!_byId.TryGetValue(id, out var puzzle)) return null;
+
+        var board = ChessBoard.FromFen(puzzle.Fen);
+        var sanLine = new List<string>(puzzle.SolutionUci.Length);
+        string? lastFrom = null;
+        string? lastTo = null;
+
+        foreach (var uci in puzzle.SolutionUci)
+        {
+            var res = ApplyUci(board, uci);
+            if (!res.Success) break;
+            sanLine.Add(res.San);
+            lastFrom = Square.ToAlgebraic(res.AppliedMove.From);
+            lastTo = Square.ToAlgebraic(res.AppliedMove.To);
+        }
+
+        return new PuzzleSolutionResponse(
+            puzzle.Id,
+            board.ToFen(),
+            board.SideToMove.ToLowerName(),
+            board.IsKingInCheck(board.SideToMove),
+            lastFrom,
+            lastTo,
+            sanLine);
+    }
+
     public PuzzleMoveResponse? ValidateStep(string id, PuzzleMoveRequest req)
     {
         if (!_byId.TryGetValue(id, out var puzzle)) return null;

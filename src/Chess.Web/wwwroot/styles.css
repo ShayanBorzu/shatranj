@@ -920,6 +920,27 @@ input[type="text"]:focus, select:focus {
   direction: ltr;
 }
 
+.hearts-pill {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(239, 68, 68, 0.16);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  direction: ltr;
+  white-space: nowrap;
+}
+
+@keyframes heartPulse {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+
+.hearts-pill.pulse {
+  animation: heartPulse 0.32s ease;
+}
+
 .roadmap-summary {
   display: flex;
   flex-direction: column;

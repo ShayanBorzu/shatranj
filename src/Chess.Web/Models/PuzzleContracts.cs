@@ -72,3 +72,12 @@ public sealed record PuzzleHintResponse(
     string FromSquare,
     string HintEn,
     string HintFa);
+
+public sealed record PuzzleSolutionResponse(
+    string Id,
+    string FinalFen,
+    string SideToMove,
+    bool InCheck,
+    string? LastFrom,
+    string? LastTo,
+    IReadOnlyList<string> SanLine);

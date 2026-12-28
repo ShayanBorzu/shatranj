@@ -282,6 +282,12 @@ api.MapGet("/puzzles/{id}/hint", (string id, int? moveIndex, PuzzleService puzzl
     return hint is null ? Results.NotFound(new ApiError("Hint not available.")) : Results.Ok(hint);
 });
 
+api.MapGet("/puzzles/{id}/solution", (string id, PuzzleService puzzles) =>
+{
+    var sol = puzzles.RevealSolution(id);
+    return sol is null ? Results.NotFound(new ApiError("Puzzle not found.")) : Results.Ok(sol);
+});
+
 api.MapPost("/puzzles/{id}/move", async (string id, PuzzleMoveRequest req, HttpRequest http, AuthService auth, IUserStore users, PuzzleService puzzles, CancellationToken ct) =>
 {
     var res = puzzles.ValidateStep(id, req);

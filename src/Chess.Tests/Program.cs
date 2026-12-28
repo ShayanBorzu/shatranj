@@ -281,6 +281,10 @@ await TestAsync("All 240 roadmap puzzles have 100% legal solution lines & clean 
     var daily1 = svc.GetDailyPuzzle(new DateOnly(2026, 12, 28));
     var daily2 = svc.GetDailyPuzzle(new DateOnly(2026, 12, 28));
     Assert(daily1.Id == daily2.Id && daily1.IsDaily, "Daily puzzle must be deterministic per UTC date");
+
+    var revealed = svc.RevealSolution(daily1.Id);
+    Assert(revealed is not null && revealed.SanLine.Count > 0 && !string.IsNullOrEmpty(revealed.FinalFen),
+        "RevealSolution should return full SAN line and final FEN");
     return Task.CompletedTask;
 });
 

@@ -92,6 +92,8 @@
       findBestMoveBlack: "Find the best move for Black!",
       puzzleCorrect: "Nice move! Keep going...",
       puzzleWrong: "Not quite — give it another try!",
+      puzzleWrongHearts: "Wrong move! {left} heart(s) left.",
+      puzzleLostDaily: "You lost today's puzzle! Here is the solution.",
       puzzleSolved: "Solved! Awesome job!",
       puzzleSolvedDaily: "Daily puzzle solved! Streak updated!",
       tabLeaderboard: "Rankings",
@@ -225,6 +227,8 @@
       findBestMoveBlack: "بهترین حرکت برای سیاه را پیدا کنید!",
       puzzleCorrect: "آفرین! ادامه دهید...",
       puzzleWrong: "درست نبود — دوباره امتحان کنید!",
+      puzzleWrongHearts: "اشتباه بود! {left} قلب باقی مانده.",
+      puzzleLostDaily: "امروز باختید! این هم راه‌حل کامل معما.",
       puzzleSolved: "آفرین! معما حل شد!",
       puzzleSolvedDaily: "معمای روز حل شد! رکوردتان ثبت شد!",
       tabLeaderboard: "برترین‌ها",
@@ -364,6 +368,8 @@
     puzzleSelectedSq: null,
     puzzleHintSq: null,
     puzzleBusy: false,
+    puzzleHearts: 3,
+    puzzleFailed: false,
     // Auth, Roles & Leaderboard
     authToken: localStorage.getItem("chess_auth_token") || null,
     currentUser: null,
@@ -885,6 +891,66 @@
     }
   }
 
+  function getDailyStateKey(dateUtc) {
+    return `chess_daily_state_${dateUtc}`;
+  }
+
+  function loadDailyState(dateUtc) {
+    try {
+      return JSON.parse(localStorage.getItem(getDailyStateKey(dateUtc)) || "null") || { hearts: 3, status: "playing" };
+    } catch {
+      return { hearts: 3, status: "playing" };
+    }
+  }
+
+  function saveDailyState(dateUtc, obj) {
+    if (!dateUtc) return;
+    localStorage.setItem(getDailyStateKey(dateUtc), JSON.stringify(obj));
+  }
+
+  function renderPuzzleHearts() {
+    const el = $("puzzleHeartsBadge");
+    if (!el || !state.puzzle) return;
+    if (!state.puzzle.isDaily) {
+      el.classList.add("hidden");
+      return;
+    }
+    el.classList.remove("hidden");
+    const filled = Math.max(0, Math.min(3, state.puzzleHearts));
+    el.textContent = "❤️".repeat(filled) + "🖤".repeat(3 - filled);
+  }
+
+  async function revealLostDailySolution() {
+    if (!state.puzzle) return;
+    try {
+      const sol = await api(`/api/puzzles/${encodeURIComponent(state.puzzle.id)}/solution`);
+      state.puzzleFen = sol.finalFen;
+      state.puzzleSideToMove = sol.sideToMove;
+      state.puzzleInCheck = sol.inCheck;
+      state.puzzleLastFrom = sol.lastFrom;
+      state.puzzleLastTo = sol.lastTo;
+      state.puzzleMovesSan = sol.sanLine || [];
+      state.puzzleLegalMoves = {};
+    } catch { /* ignore */ }
+
+    state.puzzleFailed = true;
+    state.puzzleSolved = true;
+    if (state.puzzle.dateUtc) {
+      saveDailyState(state.puzzle.dateUtc, { hearts: 0, status: "lost" });
+      localStorage.setItem("chess_daily_streak", "0");
+    }
+
+    const banner = $("puzzleStatusBanner");
+    banner.className = "status-banner wrong";
+    banner.textContent = t("puzzleLostDaily");
+    $("puzzleHintBtn").disabled = true;
+    $("puzzleRetryBtn").disabled = true;
+    $("puzzleNextBtn").classList.remove("hidden");
+    $("puzzleStreakBadge").textContent = `🔥 0`;
+    renderPuzzleHearts();
+    renderPuzzleAll();
+  }
+
   function loadPuzzleIntoPlayer(p, tabMode) {
     hideAllViews();
     $("puzzleView").classList.remove("hidden");
@@ -900,11 +966,16 @@
     state.puzzleLastTo = null;
     state.puzzleInCheck = false;
     state.puzzleSolved = false;
+    state.puzzleFailed = false;
     state.puzzleMovesSan = [];
     state.puzzleFlipped = p.sideToMove === "black";
     state.puzzleSelectedSq = null;
     state.puzzleHintSq = null;
     state.puzzleBusy = false;
+    state.puzzleHearts = 3;
+
+    $("puzzleHintBtn").disabled = false;
+    $("puzzleRetryBtn").disabled = false;
 
     const banner = $("puzzleStatusBanner");
     banner.className = "status-banner";
@@ -913,6 +984,16 @@
     $("puzzleHintBox").textContent = "";
     $("puzzleNextBtn").classList.add("hidden");
 
+    if (p.isDaily && p.dateUtc) {
+      const ds = loadDailyState(p.dateUtc);
+      state.puzzleHearts = typeof ds.hearts === "number" ? ds.hearts : 3;
+      if (ds.status === "lost" || state.puzzleHearts <= 0) {
+        revealLostDailySolution();
+        return;
+      }
+    }
+
+    renderPuzzleHearts();
     renderPuzzleAll();
   }
 
@@ -1204,10 +1285,33 @@
 
       const banner = $("puzzleStatusBanner");
       if (!res.correct) {
-        banner.className = "status-banner wrong";
-        banner.textContent = t("puzzleWrong");
         Sound.wrong();
         triggerShake("puzzleBoard");
+
+        if (state.puzzle.isDaily) {
+          state.puzzleHearts = Math.max(0, state.puzzleHearts - 1);
+          const hp = $("puzzleHeartsBadge");
+          hp.classList.remove("pulse");
+          void hp.offsetWidth;
+          hp.classList.add("pulse");
+          renderPuzzleHearts();
+
+          if (state.puzzleHearts <= 0) {
+            await revealLostDailySolution();
+            return;
+          }
+
+          if (state.puzzle.dateUtc) {
+            saveDailyState(state.puzzle.dateUtc, { hearts: state.puzzleHearts, status: "playing" });
+          }
+          banner.className = "status-banner wrong";
+          banner.textContent = t("puzzleWrongHearts", { left: state.puzzleHearts });
+          renderPuzzleBoard();
+          return;
+        }
+
+        banner.className = "status-banner wrong";
+        banner.textContent = t("puzzleWrong");
         renderPuzzleBoard();
         return;
       }
@@ -1228,6 +1332,9 @@
       if (res.solved) {
         state.puzzleSolved = true;
         markPuzzleSolved(state.puzzle.id, state.puzzle.isDaily, state.puzzle.dateUtc);
+        if (state.puzzle.isDaily && state.puzzle.dateUtc) {
+          saveDailyState(state.puzzle.dateUtc, { hearts: state.puzzleHearts, status: "won" });
+        }
         banner.className = "status-banner correct";
         banner.textContent = state.puzzle.isDaily ? t("puzzleSolvedDaily") : t("puzzleSolved");
         $("puzzleNextBtn").classList.remove("hidden");
