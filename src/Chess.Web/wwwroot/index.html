@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ScaleChess — C# Real-Time Chess</title>
+  <title>شطرنج — Shatranj</title>
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body data-skin="classic">
   <header class="topbar">
-    <div class="brand" id="homeLink" title="Back to Lobby" data-i18n-title="backToLobby">
+    <div class="brand" id="homeLink" title="Back to Home" data-i18n-title="backToLobby">
       <span class="brand-icon">&#9822;</span>
-      <span data-i18n="brandName">ScaleChess</span>
-      <span class="badge">C# .NET 10</span>
+      <span data-i18n="brandName">شطرنج</span>
     </div>
 
     <div class="topbar-controls">
@@ -40,8 +39,6 @@
           <button id="logoutBtn" class="btn btn-ghost btn-xs nowrap" data-i18n="logout">Out</button>
         </div>
       </div>
-
-      <div class="cluster-pill" id="clusterInfo">Connecting...</div>
     </div>
   </header>
 
@@ -58,10 +55,9 @@
     <!-- LOBBY VIEW -->
     <section id="lobbyView" class="lobby-grid">
       <div class="card hero-card">
-        <h1 data-i18n="heroTitle">Play Chess at Scale</h1>
+        <h1 data-i18n="heroTitle">Play Chess Anytime</h1>
         <p class="subtitle" data-i18n="heroSubtitle">
-          Stateless ASP.NET Core backend, FIDE rules engine, real-time WebSockets,
-          and horizontal Redis scaling ready out of the box.
+          Challenge a friend, practice against the computer, or solve 240 fun puzzles from beginner to grandmaster.
         </p>
 
         <div class="form-row">
@@ -89,19 +85,19 @@
             </select>
           </div>
           <div>
-            <label for="botLevelSelect" data-i18n="botDifficulty">Bot Difficulty</label>
+            <label for="botLevelSelect" data-i18n="botDifficulty">Computer Level</label>
             <select id="botLevelSelect">
-              <option value="1" data-i18n="botEasy">Easy (Depth 1)</option>
-              <option value="2" selected data-i18n="botMedium">Medium (Depth 2)</option>
-              <option value="3" data-i18n="botHard">Hard (Depth 3)</option>
+              <option value="1" data-i18n="botEasy">Easy</option>
+              <option value="2" selected data-i18n="botMedium">Medium</option>
+              <option value="3" data-i18n="botHard">Hard</option>
             </select>
           </div>
         </div>
 
         <div class="action-buttons">
-          <button id="quickMatchBtn" class="btn btn-primary" data-i18n="quickMatch">Quick Match Online</button>
-          <button id="createInviteBtn" class="btn btn-secondary" data-i18n="createInvite">Create Private / Invite</button>
-          <button id="playBotBtn" class="btn btn-accent" data-i18n="playBot">Play vs C# Bot</button>
+          <button id="quickMatchBtn" class="btn btn-primary" data-i18n="quickMatch">Find an Opponent</button>
+          <button id="createInviteBtn" class="btn btn-secondary" data-i18n="createInvite">Play with a Friend</button>
+          <button id="playBotBtn" class="btn btn-accent" data-i18n="playBot">Play vs Computer</button>
         </div>
 
         <div id="matchmakingBanner" class="banner hidden">
@@ -161,7 +157,7 @@
             <div class="game-id-row">
               <span class="muted" data-i18n="gameLabel">Game</span>
               <code id="gameIdDisplay">--------</code>
-              <span id="wsStatusDot" class="ws-dot" title="WebSocket status"></span>
+              <span id="wsStatusDot" class="ws-dot" title="Connection"></span>
             </div>
             <div id="roleBadge" class="role-badge">Spectator</div>
           </div>
@@ -190,8 +186,7 @@
 
         <div class="moves-section">
           <div class="moves-header">
-            <span data-i18n="moveHistory">Move History</span>
-            <button id="copyFenBtn" class="btn btn-ghost btn-xs" data-i18n="copyFen">Copy FEN</button>
+            <span data-i18n="moveHistory">Moves</span>
           </div>
           <div id="moveList" class="move-list"></div>
         </div>
@@ -201,8 +196,6 @@
           <button id="offerDrawBtn" class="btn btn-secondary btn-sm" data-i18n="offerDraw">Offer Draw</button>
           <button id="resignBtn" class="btn btn-danger btn-sm" data-i18n="resign">Resign</button>
         </div>
-
-        <div class="node-footer muted" id="gameNodeFooter">Served by node: —</div>
       </aside>
     </section>
 
