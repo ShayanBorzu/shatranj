@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: shatranj
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health/live
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: SEED_ADMIN_USER
+        value: admin
+      - key: SEED_ADMIN_PASS
+        generateValue: true
