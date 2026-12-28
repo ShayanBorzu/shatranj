@@ -1,0 +1,3791 @@
+[
+  {
+    "id": "beg-10",
+    "tierId": "beginner",
+    "rating": 344,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on c8",
+    "titleFa": "کیش‌مات با رخ در c8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "5k2/4ppp1/8/8/8/2R1K3/8/8 w - - 0 1",
+    "solutionUci": [
+      "c3c8"
+    ]
+  },
+  {
+    "id": "beg-11",
+    "tierId": "beginner",
+    "rating": 355,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on h7",
+    "titleFa": "کیش‌مات با رخ در h7",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "8/n3R3/8/8/5KQ1/8/7k/8 w - - 0 1",
+    "solutionUci": [
+      "e7h7"
+    ]
+  },
+  {
+    "id": "beg-12",
+    "tierId": "beginner",
+    "rating": 366,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on d8",
+    "titleFa": "کیش‌مات با وزیر در d8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "7k/6pp/8/2n5/7Q/2K5/8/8 w - - 0 1",
+    "solutionUci": [
+      "h4d8"
+    ]
+  },
+  {
+    "id": "beg-13",
+    "tierId": "beginner",
+    "rating": 377,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on b8",
+    "titleFa": "کیش‌مات با وزیر در b8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "5k2/4ppp1/8/8/1Q3R2/1K6/8/8 w - - 0 1",
+    "solutionUci": [
+      "b4b8"
+    ]
+  },
+  {
+    "id": "beg-14",
+    "tierId": "beginner",
+    "rating": 388,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on b1",
+    "titleFa": "کیش‌مات با رخ در b1",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "8/8/1k6/8/8/8/1r3PPP/6K1 b - - 0 1",
+    "solutionUci": [
+      "b2b1"
+    ]
+  },
+  {
+    "id": "beg-15",
+    "tierId": "beginner",
+    "rating": 399,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on g1",
+    "titleFa": "کیش‌مات با وزیر در g1",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "8/Q7/8/8/8/5K2/R7/3k4 w - - 0 1",
+    "solutionUci": [
+      "a7g1"
+    ]
+  },
+  {
+    "id": "beg-16",
+    "tierId": "beginner",
+    "rating": 410,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on d8",
+    "titleFa": "کیش‌مات با رخ در d8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "6k1/5ppp/8/8/8/8/4K3/3R4 w - - 0 1",
+    "solutionUci": [
+      "d1d8"
+    ]
+  },
+  {
+    "id": "beg-17",
+    "tierId": "beginner",
+    "rating": 421,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on f7",
+    "titleFa": "کیش‌مات با وزیر در f7",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "5K2/4PPP1/8/8/2q5/8/5r1k/8 b - - 0 1",
+    "solutionUci": [
+      "c4f7"
+    ]
+  },
+  {
+    "id": "beg-18",
+    "tierId": "beginner",
+    "rating": 432,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on d8",
+    "titleFa": "کیش‌مات با وزیر در d8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "6k1/5ppp/8/8/2r3RQ/8/K7/8 w - - 0 1",
+    "solutionUci": [
+      "h4d8"
+    ]
+  },
+  {
+    "id": "beg-19",
+    "tierId": "beginner",
+    "rating": 443,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on c8",
+    "titleFa": "کیش‌مات با رخ در c8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "5k2/4ppp1/8/8/8/3bK3/2R5/8 w - - 0 1",
+    "solutionUci": [
+      "c2c8"
+    ]
+  },
+  {
+    "id": "beg-1",
+    "tierId": "beginner",
+    "rating": 450,
+    "theme": "Mate in 1",
+    "titleEn": "Back-Rank Rook Mate",
+    "titleFa": "مات ردیف آخر با رخ",
+    "hintEn": "Slide your rook to the eighth rank.",
+    "hintFa": "رخ را به ردیف هشتم ببرید.",
+    "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+    "solutionUci": [
+      "a1a8"
+    ]
+  },
+  {
+    "id": "beg-20",
+    "tierId": "beginner",
+    "rating": 454,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on b8",
+    "titleFa": "کیش‌مات با وزیر در b8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "3k4/2ppp3/1Q6/8/8/7K/3R4/8 w - - 0 1",
+    "solutionUci": [
+      "b6b8"
+    ]
+  },
+  {
+    "id": "beg-21",
+    "tierId": "beginner",
+    "rating": 465,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on h4",
+    "titleFa": "کیش‌مات با رخ در h4",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "7k/8/4QK2/8/3R4/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "d4h4"
+    ]
+  },
+  {
+    "id": "beg-22",
+    "tierId": "beginner",
+    "rating": 476,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on f8",
+    "titleFa": "کیش‌مات با رخ در f8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "3k4/2ppp3/8/8/8/1p6/3K1R2/1R6 w - - 0 1",
+    "solutionUci": [
+      "f2f8"
+    ]
+  },
+  {
+    "id": "beg-23",
+    "tierId": "beginner",
+    "rating": 487,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on g2",
+    "titleFa": "کیش‌مات با وزیر در g2",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "8/8/8/8/5RQ1/5K2/8/7k w - - 0 1",
+    "solutionUci": [
+      "g4g2"
+    ]
+  },
+  {
+    "id": "beg-24",
+    "tierId": "beginner",
+    "rating": 498,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on b1",
+    "titleFa": "کیش‌مات با رخ در b1",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "8/8/7k/1q6/8/8/1r2PPP1/5K2 b - - 0 1",
+    "solutionUci": [
+      "b2b1"
+    ]
+  },
+  {
+    "id": "beg-25",
+    "tierId": "beginner",
+    "rating": 509,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on f1",
+    "titleFa": "کیش‌مات با وزیر در f1",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "8/5Q2/8/8/8/4K3/4Q3/2k5 w - - 0 1",
+    "solutionUci": [
+      "f7f1"
+    ]
+  },
+  {
+    "id": "beg-2",
+    "tierId": "beginner",
+    "rating": 520,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Kiss Checkmate",
+    "titleFa": "مات کلاسیک با وزیر",
+    "hintEn": "Bring the queen right in front of the king, supported by your king.",
+    "hintFa": "وزیر را با حمایت شاه جلوی شاه حریف بگذارید.",
+    "fen": "7k/5Q2/5K2/8/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "f7g7"
+    ]
+  },
+  {
+    "id": "beg-26",
+    "tierId": "beginner",
+    "rating": 520,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on a4",
+    "titleFa": "کیش‌مات با رخ در a4",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "8/8/4p3/1QK5/6R1/k7/8/8 w - - 0 1",
+    "solutionUci": [
+      "g4a4"
+    ]
+  },
+  {
+    "id": "beg-64",
+    "tierId": "beginner",
+    "rating": 520,
+    "theme": "Promotion",
+    "titleEn": "Promote on e8",
+    "titleFa": "ترفیع پیاده در خانه e8",
+    "hintEn": "Promote your passed pawn to a queen.",
+    "hintFa": "سرباز رونده را به وزیر ترفیع دهید.",
+    "fen": "k7/4P1p1/3K4/8/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "e7e8q"
+    ]
+  },
+  {
+    "id": "beg-27",
+    "tierId": "beginner",
+    "rating": 531,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on e8",
+    "titleFa": "کیش‌مات با رخ در e8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "6k1/5ppp/8/8/8/6K1/4R3/8 w - - 0 1",
+    "solutionUci": [
+      "e2e8"
+    ]
+  },
+  {
+    "id": "beg-28",
+    "tierId": "beginner",
+    "rating": 542,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on c1",
+    "titleFa": "کیش‌مات با رخ در c1",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "3k4/8/2r5/8/6r1/8/4PPP1/5K2 b - - 0 1",
+    "solutionUci": [
+      "c6c1"
+    ]
+  },
+  {
+    "id": "beg-65",
+    "tierId": "beginner",
+    "rating": 550,
+    "theme": "Promotion",
+    "titleEn": "Promote on f8",
+    "titleFa": "ترفیع پیاده در خانه f8",
+    "hintEn": "Promote your passed pawn to a queen.",
+    "hintFa": "سرباز رونده را به وزیر ترفیع دهید.",
+    "fen": "k7/5P1p/4K3/8/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "f7f8q"
+    ]
+  },
+  {
+    "id": "beg-29",
+    "tierId": "beginner",
+    "rating": 552,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on c8",
+    "titleFa": "کیش‌مات با رخ در c8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "5k2/2R1ppp1/8/8/8/5K2/8/8 w - - 0 1",
+    "solutionUci": [
+      "c7c8"
+    ]
+  },
+  {
+    "id": "beg-30",
+    "tierId": "beginner",
+    "rating": 564,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on e2",
+    "titleFa": "کیش‌مات با وزیر در e2",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "8/8/6R1/7Q/8/3K4/8/5k2 w - - 0 1",
+    "solutionUci": [
+      "h5e2"
+    ]
+  },
+  {
+    "id": "beg-31",
+    "tierId": "beginner",
+    "rating": 575,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on d8",
+    "titleFa": "کیش‌مات با رخ در d8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "5k2/4ppp1/8/8/8/6K1/8/3R4 w - - 0 1",
+    "solutionUci": [
+      "d1d8"
+    ]
+  },
+  {
+    "id": "beg-66",
+    "tierId": "beginner",
+    "rating": 580,
+    "theme": "Promotion",
+    "titleEn": "Promote on g8",
+    "titleFa": "ترفیع پیاده در خانه g8",
+    "hintEn": "Promote your passed pawn to a queen.",
+    "hintFa": "سرباز رونده را به وزیر ترفیع دهید.",
+    "fen": "k7/6P1/5K2/8/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "g7g8q"
+    ]
+  },
+  {
+    "id": "beg-32",
+    "tierId": "beginner",
+    "rating": 586,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on c1",
+    "titleFa": "کیش‌مات با وزیر در c1",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "8/8/2Q5/8/8/5K2/5R2/7k w - - 0 1",
+    "solutionUci": [
+      "c6c1"
+    ]
+  },
+  {
+    "id": "beg-33",
+    "tierId": "beginner",
+    "rating": 597,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on g8",
+    "titleFa": "کیش‌مات با رخ در g8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "2k5/1ppp4/8/8/8/6R1/8/2Q3K1 w - - 0 1",
+    "solutionUci": [
+      "g3g8"
+    ]
+  },
+  {
+    "id": "beg-3",
+    "tierId": "beginner",
+    "rating": 600,
+    "theme": "Mate in 1",
+    "titleEn": "Scholar's Finish",
+    "titleFa": "ضربه پایانی کیش‌مات ناپلئونی",
+    "hintEn": "Capture the weak f7 pawn with your queen.",
+    "hintFa": "سرباز ضعیف f7 را با وزیر بزنید.",
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "solutionUci": [
+      "h5f7"
+    ]
+  },
+  {
+    "id": "beg-34",
+    "tierId": "beginner",
+    "rating": 608,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on c8",
+    "titleFa": "کیش‌مات با وزیر در c8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "5k2/4ppp1/8/8/2Q5/8/K7/8 w - - 0 1",
+    "solutionUci": [
+      "c4c8"
+    ]
+  },
+  {
+    "id": "beg-67",
+    "tierId": "beginner",
+    "rating": 610,
+    "theme": "Promotion",
+    "titleEn": "Promote on h8",
+    "titleFa": "ترفیع پیاده در خانه h8",
+    "hintEn": "Promote your passed pawn to a queen.",
+    "hintFa": "سرباز رونده را به وزیر ترفیع دهید.",
+    "fen": "k7/7P/6K1/8/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h7h8q"
+    ]
+  },
+  {
+    "id": "beg-35",
+    "tierId": "beginner",
+    "rating": 619,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on b8",
+    "titleFa": "کیش‌مات با وزیر در b8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "5k2/4ppp1/4R3/8/5Q2/8/K5n1/8 w - - 0 1",
+    "solutionUci": [
+      "f4b8"
+    ]
+  },
+  {
+    "id": "beg-36",
+    "tierId": "beginner",
+    "rating": 630,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on a8",
+    "titleFa": "کیش‌مات با وزیر در a8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "5k2/4ppp1/8/8/8/8/7K/7Q w - - 0 1",
+    "solutionUci": [
+      "h1a8"
+    ]
+  },
+  {
+    "id": "beg-37",
+    "tierId": "beginner",
+    "rating": 641,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on d8",
+    "titleFa": "کیش‌مات با وزیر در d8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "7k/6pp/8/7n/7Q/8/8/K7 w - - 0 1",
+    "solutionUci": [
+      "h4d8"
+    ]
+  },
+  {
+    "id": "beg-38",
+    "tierId": "beginner",
+    "rating": 652,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on f8",
+    "titleFa": "کیش‌مات با وزیر در f8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "3k4/2ppp3/4R2p/8/8/8/5Q2/4K3 w - - 0 1",
+    "solutionUci": [
+      "f2f8"
+    ]
+  },
+  {
+    "id": "beg-39",
+    "tierId": "beginner",
+    "rating": 663,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on b8",
+    "titleFa": "کیش‌مات با رخ در b8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "7k/6pp/8/8/1R4R1/8/7p/K7 w - - 0 1",
+    "solutionUci": [
+      "b4b8"
+    ]
+  },
+  {
+    "id": "beg-4",
+    "tierId": "beginner",
+    "rating": 700,
+    "theme": "Mate in 1",
+    "titleEn": "Fool's Mate Pattern",
+    "titleFa": "الگوی مات احمقانه",
+    "hintEn": "Find the diagonal checkmate with your queen.",
+    "hintFa": "کیش‌مات قطری را با وزیر پیدا کنید.",
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+    "solutionUci": [
+      "d8h4"
+    ]
+  },
+  {
+    "id": "beg-x-10",
+    "tierId": "beginner",
+    "rating": 766,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on c1",
+    "titleFa": "کیش‌مات با وزیر در c1",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "2Q5/2Q5/8/8/8/5K2/8/3k4 w - - 0 1",
+    "solutionUci": [
+      "c7c1"
+    ]
+  },
+  {
+    "id": "beg-x-11",
+    "tierId": "beginner",
+    "rating": 778,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on b8",
+    "titleFa": "کیش‌مات با وزیر در b8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "2k5/8/4K3/8/1Q6/8/8/1Q6 w - - 0 1",
+    "solutionUci": [
+      "b4b8"
+    ]
+  },
+  {
+    "id": "nov-10",
+    "tierId": "novice",
+    "rating": 852,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "8/8/k1r5/8/8/8/N7/1K6 w - - 0 1",
+    "solutionUci": [
+      "a2b4",
+      "a6a5",
+      "b4c6"
+    ]
+  },
+  {
+    "id": "nov-11",
+    "tierId": "novice",
+    "rating": 860,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "8/5k1q/8/8/8/7N/1K6/8 w - - 0 1",
+    "solutionUci": [
+      "h3g5",
+      "f7e7",
+      "g5h7"
+    ]
+  },
+  {
+    "id": "nov-12",
+    "tierId": "novice",
+    "rating": 868,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "6N1/8/6k1/3r4/8/8/8/4K3 w - - 0 1",
+    "solutionUci": [
+      "g8e7",
+      "g6f6",
+      "e7d5"
+    ]
+  },
+  {
+    "id": "nov-13",
+    "tierId": "novice",
+    "rating": 876,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "8/4k3/8/8/2n5/3Q4/8/3K4 b - - 0 1",
+    "solutionUci": [
+      "c4b2",
+      "d1c1",
+      "b2d3"
+    ]
+  },
+  {
+    "id": "nov-1",
+    "tierId": "novice",
+    "rating": 880,
+    "theme": "Fork",
+    "titleEn": "Royal Knight Fork",
+    "titleFa": "چنگال سلطنتی با اسب",
+    "hintEn": "Jump your knight to fork the king and rook.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "2r1k3/8/8/8/4N3/8/8/4K3 w - - 0 1",
+    "solutionUci": [
+      "e4d6",
+      "e8d7",
+      "d6c8"
+    ]
+  },
+  {
+    "id": "nov-14",
+    "tierId": "novice",
+    "rating": 884,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "3N4/8/3r4/k7/8/8/8/6K1 w - - 0 1",
+    "solutionUci": [
+      "d8b7",
+      "a5a4",
+      "b7d6"
+    ]
+  },
+  {
+    "id": "nov-15",
+    "tierId": "novice",
+    "rating": 892,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "7N/8/8/4k3/5q2/8/8/4K3 w - - 0 1",
+    "solutionUci": [
+      "h8g6",
+      "e5d4",
+      "g6f4"
+    ]
+  },
+  {
+    "id": "nov-16",
+    "tierId": "novice",
+    "rating": 900,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "8/5N2/8/8/8/3r1k2/8/5K2 w - - 0 1",
+    "solutionUci": [
+      "f7e5",
+      "f3f4",
+      "e5d3"
+    ]
+  },
+  {
+    "id": "nov-17",
+    "tierId": "novice",
+    "rating": 908,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "r7/3N4/8/8/k7/8/8/3K4 w - - 0 1",
+    "solutionUci": [
+      "d7b6",
+      "a4a3",
+      "b6a8"
+    ]
+  },
+  {
+    "id": "nov-18",
+    "tierId": "novice",
+    "rating": 916,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "3k4/8/4R3/5K2/8/1n6/8/8 b - - 0 1",
+    "solutionUci": [
+      "b3d4",
+      "f5e4",
+      "d4e6"
+    ]
+  },
+  {
+    "id": "nov-19",
+    "tierId": "novice",
+    "rating": 924,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "8/5r2/8/8/6k1/5N2/8/4K3 w - - 0 1",
+    "solutionUci": [
+      "f3e5",
+      "g4f4",
+      "e5f7"
+    ]
+  },
+  {
+    "id": "nov-20",
+    "tierId": "novice",
+    "rating": 932,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "8/k7/8/1R6/8/8/4K3/1n6 b - - 0 1",
+    "solutionUci": [
+      "b1c3",
+      "e2d3",
+      "c3b5"
+    ]
+  },
+  {
+    "id": "nov-21",
+    "tierId": "novice",
+    "rating": 940,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "5k2/8/8/4N3/7q/8/8/1K6 w - - 0 1",
+    "solutionUci": [
+      "e5g6",
+      "f8e8",
+      "g6h4"
+    ]
+  },
+  {
+    "id": "nov-22",
+    "tierId": "novice",
+    "rating": 948,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "8/1k6/8/8/4K3/5R2/8/5n2 b - - 0 1",
+    "solutionUci": [
+      "f1d2",
+      "e4d5",
+      "d2f3"
+    ]
+  },
+  {
+    "id": "nov-23",
+    "tierId": "novice",
+    "rating": 956,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "6Q1/2k5/8/7K/4n3/8/8/8 b - - 0 1",
+    "solutionUci": [
+      "e4f6",
+      "h5g6",
+      "f6g8"
+    ]
+  },
+  {
+    "id": "nov-2",
+    "tierId": "novice",
+    "rating": 960,
+    "theme": "Fork",
+    "titleEn": "Family Fork on c7",
+    "titleFa": "چنگال سه‌گانه روی c7",
+    "hintEn": "Attack the king, rook, and queen from c7.",
+    "hintFa": "از خانه c7 به شاه، رخ و وزیر حمله کنید.",
+    "fen": "r3k3/8/8/1N1q4/8/8/8/4K3 w - - 0 1",
+    "solutionUci": [
+      "b5c7",
+      "e8d7",
+      "c7d5"
+    ]
+  },
+  {
+    "id": "nov-24",
+    "tierId": "novice",
+    "rating": 964,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "8/8/3N4/r1k5/8/8/2K5/8 w - - 0 1",
+    "solutionUci": [
+      "d6b7",
+      "c5c4",
+      "b7a5"
+    ]
+  },
+  {
+    "id": "nov-25",
+    "tierId": "novice",
+    "rating": 972,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "8/3k4/8/8/r7/3N4/4K3/8 w - - 0 1",
+    "solutionUci": [
+      "d3c5",
+      "d7c6",
+      "c5a4"
+    ]
+  },
+  {
+    "id": "nov-26",
+    "tierId": "novice",
+    "rating": 980,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "8/k7/3Q4/4K3/8/8/3n4/8 b - - 0 1",
+    "solutionUci": [
+      "d2c4",
+      "e5d4",
+      "c4d6"
+    ]
+  },
+  {
+    "id": "nov-27",
+    "tierId": "novice",
+    "rating": 988,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "8/8/4k3/7q/8/7N/8/K7 w - - 0 1",
+    "solutionUci": [
+      "h3f4",
+      "e6d6",
+      "f4h5"
+    ]
+  },
+  {
+    "id": "nov-28",
+    "tierId": "novice",
+    "rating": 996,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "5N2/4k3/8/8/5q2/8/8/7K w - - 0 1",
+    "solutionUci": [
+      "f8g6",
+      "e7d6",
+      "g6f4"
+    ]
+  },
+  {
+    "id": "nov-29",
+    "tierId": "novice",
+    "rating": 1004,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "8/5kn1/3K4/8/7Q/8/8/8 b - - 0 1",
+    "solutionUci": [
+      "g7f5",
+      "d6c7",
+      "f5h4"
+    ]
+  },
+  {
+    "id": "nov-30",
+    "tierId": "novice",
+    "rating": 1012,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (queen)",
+    "titleFa": "چنگال اسب روی وزیر",
+    "hintEn": "Fork the king and the queen with your knight.",
+    "hintFa": "با اسب به شاه و وزیر همزمان حمله کنید.",
+    "fen": "8/k3q3/8/8/1N6/8/5K2/8 w - - 0 1",
+    "solutionUci": [
+      "b4c6",
+      "a7a6",
+      "c6e7"
+    ]
+  },
+  {
+    "id": "nov-31",
+    "tierId": "novice",
+    "rating": 1020,
+    "theme": "Fork",
+    "titleEn": "Knight Fork (rook)",
+    "titleFa": "چنگال اسب روی رخ",
+    "hintEn": "Fork the king and the rook with your knight.",
+    "hintFa": "با اسب به شاه و رخ همزمان حمله کنید.",
+    "fen": "8/8/2N5/1r3k2/8/8/8/2K5 w - - 0 1",
+    "solutionUci": [
+      "c6d4",
+      "f5e4",
+      "d4b5"
+    ]
+  },
+  {
+    "id": "nov-3",
+    "tierId": "novice",
+    "rating": 1050,
+    "theme": "Skewer",
+    "titleEn": "Back-Rank Skewer",
+    "titleFa": "سیخ ردیف آخر",
+    "hintEn": "Check the king so it must step aside and expose the rook.",
+    "hintFa": "شاه را کیش کنید تا مجبور به کنار رفتن شود و رخ بیفتد.",
+    "fen": "4k3/8/8/8/8/8/r7/R3K3 w - - 0 1",
+    "solutionUci": [
+      "a1a2"
+    ]
+  },
+  {
+    "id": "nov-m-10",
+    "tierId": "novice",
+    "rating": 1074,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on b7",
+    "titleFa": "کیش‌مات با وزیر در b7",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "k7/8/2K5/8/1Q6/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "b4b7"
+    ]
+  },
+  {
+    "id": "nov-m-11",
+    "tierId": "novice",
+    "rating": 1082,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on d8",
+    "titleFa": "کیش‌مات با وزیر در d8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "1B5k/6pp/8/8/7Q/8/1K6/8 w - - 0 1",
+    "solutionUci": [
+      "h4d8"
+    ]
+  },
+  {
+    "id": "nov-m-12",
+    "tierId": "novice",
+    "rating": 1090,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on a2",
+    "titleFa": "کیش‌مات با رخ در a2",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "8/b7/1RK5/8/k7/8/4R3/8 w - - 0 1",
+    "solutionUci": [
+      "e2a2"
+    ]
+  },
+  {
+    "id": "nov-m-13",
+    "tierId": "novice",
+    "rating": 1099,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on c1",
+    "titleFa": "کیش‌مات با وزیر در c1",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "8/8/4k3/8/8/8/1q2PPP1/1n3K2 b - - 0 1",
+    "solutionUci": [
+      "b2c1"
+    ]
+  },
+  {
+    "id": "nov-m-14",
+    "tierId": "novice",
+    "rating": 1107,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on e8",
+    "titleFa": "کیش‌مات با رخ در e8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "6k1/5ppp/8/4R3/8/8/8/K7 w - - 0 1",
+    "solutionUci": [
+      "e5e8"
+    ]
+  },
+  {
+    "id": "nov-m-15",
+    "tierId": "novice",
+    "rating": 1115,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on g2",
+    "titleFa": "کیش‌مات با وزیر در g2",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "8/8/8/6q1/8/5k2/B7/7K b - - 0 1",
+    "solutionUci": [
+      "g5g2"
+    ]
+  },
+  {
+    "id": "nov-m-16",
+    "tierId": "novice",
+    "rating": 1124,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on g7",
+    "titleFa": "کیش‌مات با وزیر در g7",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "3N3k/8/5K2/8/8/8/6Q1/8 w - - 0 1",
+    "solutionUci": [
+      "g2g7"
+    ]
+  },
+  {
+    "id": "nov-m-17",
+    "tierId": "novice",
+    "rating": 1132,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on h7",
+    "titleFa": "کیش‌مات با رخ در h7",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "8/3r4/8/8/8/5k2/4n3/7K b - - 0 1",
+    "solutionUci": [
+      "d7h7"
+    ]
+  },
+  {
+    "id": "nov-m-18",
+    "tierId": "novice",
+    "rating": 1140,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on c8",
+    "titleFa": "کیش‌مات با رخ در c8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "7k/6pp/2R5/8/8/7K/8/8 w - - 0 1",
+    "solutionUci": [
+      "c6c8"
+    ]
+  },
+  {
+    "id": "nov-m-19",
+    "tierId": "novice",
+    "rating": 1148,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on d8",
+    "titleFa": "کیش‌مات با رخ در d8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "5k2/3Rppp1/8/8/8/8/7K/8 w - - 0 1",
+    "solutionUci": [
+      "d7d8"
+    ]
+  },
+  {
+    "id": "nov-4",
+    "tierId": "novice",
+    "rating": 1150,
+    "theme": "Mate in 1",
+    "titleEn": "Smothered Corner Mate",
+    "titleFa": "مات خفه در گوشه صفحه",
+    "hintEn": "Deliver mate with the knight while Black's king is boxed in.",
+    "hintFa": "وقتی شاه سیاه گیر کرده با اسب مات کنید.",
+    "fen": "6rk/6pp/8/5N2/8/8/8/6K1 w - - 0 1",
+    "solutionUci": [
+      "f5h6"
+    ]
+  },
+  {
+    "id": "nov-m-20",
+    "tierId": "novice",
+    "rating": 1157,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on d8",
+    "titleFa": "کیش‌مات با رخ در d8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "6k1/5ppp/8/8/8/3R4/B3K3/8 w - - 0 1",
+    "solutionUci": [
+      "d3d8"
+    ]
+  },
+  {
+    "id": "nov-m-21",
+    "tierId": "novice",
+    "rating": 1165,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on e8",
+    "titleFa": "کیش‌مات با رخ در e8",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "6k1/4Rppp/8/8/8/8/8/K7 w - - 0 1",
+    "solutionUci": [
+      "e7e8"
+    ]
+  },
+  {
+    "id": "nov-m-22",
+    "tierId": "novice",
+    "rating": 1173,
+    "theme": "Mate in 1",
+    "titleEn": "Queen Mate on h8",
+    "titleFa": "کیش‌مات با وزیر در h8",
+    "hintEn": "Look for a forcing checkmate with your queen.",
+    "hintFa": "یک کیش‌مات اجباری با وزیر پیدا کنید.",
+    "fen": "5k2/8/3K4/8/8/8/Q6Q/8 w - - 0 1",
+    "solutionUci": [
+      "h2h8"
+    ]
+  },
+  {
+    "id": "nov-m-23",
+    "tierId": "novice",
+    "rating": 1181,
+    "theme": "Mate in 1",
+    "titleEn": "Rook Mate on b1",
+    "titleFa": "کیش‌مات با رخ در b1",
+    "hintEn": "Look for a forcing checkmate with your rook.",
+    "hintFa": "یک کیش‌مات اجباری با رخ پیدا کنید.",
+    "fen": "8/8/3k4/8/1r6/8/4PPP1/5K2 b - - 0 1",
+    "solutionUci": [
+      "b4b1"
+    ]
+  },
+  {
+    "id": "int-10",
+    "tierId": "intermediate",
+    "rating": 1247,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "5k2/8/6R1/3K4/4R3/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "d5e6",
+      "f8e8",
+      "g6g8"
+    ]
+  },
+  {
+    "id": "int-11",
+    "tierId": "intermediate",
+    "rating": 1257,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/8/7k/4r3/8/5K2 b - - 0 1",
+    "solutionUci": [
+      "h4g3",
+      "f1g1",
+      "e3e1"
+    ]
+  },
+  {
+    "id": "int-12",
+    "tierId": "intermediate",
+    "rating": 1266,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/7k/2R5/8/1R3K2/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "b4b7",
+      "h7g8",
+      "c6c8"
+    ]
+  },
+  {
+    "id": "int-13",
+    "tierId": "intermediate",
+    "rating": 1275,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/4q2r/8/3k4/8/2P5/1K6 b - - 0 1",
+    "solutionUci": [
+      "d4c3",
+      "b1a1",
+      "h6h1"
+    ]
+  },
+  {
+    "id": "int-1",
+    "tierId": "intermediate",
+    "rating": 1280,
+    "theme": "Mate in 2",
+    "titleEn": "Two Rooks Ladder",
+    "titleFa": "نردبان دو رخ",
+    "hintEn": "Start with the rook check on the seventh rank.",
+    "hintFa": "با کیش رخ در ردیف هفتم شروع کنید.",
+    "fen": "6k1/8/8/8/8/8/1R6/R5K1 w - - 0 1",
+    "solutionUci": [
+      "b2b7",
+      "g8f8",
+      "a1a8"
+    ]
+  },
+  {
+    "id": "int-14",
+    "tierId": "intermediate",
+    "rating": 1284,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/8/7R/7K/R7/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "a4a7",
+      "g8f8",
+      "h6h8"
+    ]
+  },
+  {
+    "id": "int-15",
+    "tierId": "intermediate",
+    "rating": 1294,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k7/8/2K2R2/8/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "c6b6",
+      "a8b8",
+      "f6f8"
+    ]
+  },
+  {
+    "id": "int-16",
+    "tierId": "intermediate",
+    "rating": 1303,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/r6k/3q4/8/7K/8/8 b - - 0 1",
+    "solutionUci": [
+      "a6g6",
+      "h3h4",
+      "d5h1"
+    ]
+  },
+  {
+    "id": "int-17",
+    "tierId": "intermediate",
+    "rating": 1312,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/5R2/7k/8/8/7K/7R/8 w - - 0 1",
+    "solutionUci": [
+      "h2g2",
+      "h6h5",
+      "f7h7"
+    ]
+  },
+  {
+    "id": "int-18",
+    "tierId": "intermediate",
+    "rating": 1321,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/k7/8/8/K1Q5/6R1 w - - 0 1",
+    "solutionUci": [
+      "g1b1",
+      "a5a6",
+      "c2a4"
+    ]
+  },
+  {
+    "id": "int-19",
+    "tierId": "intermediate",
+    "rating": 1331,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1k6/8/K7/6R1/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "g5c5",
+      "b8a8",
+      "c5c8"
+    ]
+  },
+  {
+    "id": "int-20",
+    "tierId": "intermediate",
+    "rating": 1340,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1k6/5Q2/8/3K4/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "d5c6",
+      "b8a8",
+      "f7b7"
+    ]
+  },
+  {
+    "id": "int-21",
+    "tierId": "intermediate",
+    "rating": 1349,
+    "theme": "Sacrifice",
+    "titleEn": "Forcing Rook Sacrifice",
+    "titleFa": "قربانی اجباری رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1k6/ppR5/1R1K4/8/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "c7b7",
+      "b8a8",
+      "b7b8"
+    ]
+  },
+  {
+    "id": "int-22",
+    "tierId": "intermediate",
+    "rating": 1358,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/k7/8/2K5/4RQ2/8/8 w - - 0 1",
+    "solutionUci": [
+      "e3b3",
+      "a6a5",
+      "f3a8"
+    ]
+  },
+  {
+    "id": "int-23",
+    "tierId": "intermediate",
+    "rating": 1368,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "R7/8/7k/8/7K/8/Q7/8 w - - 0 1",
+    "solutionUci": [
+      "a8a7",
+      "h6g6",
+      "a2e6"
+    ]
+  },
+  {
+    "id": "int-24",
+    "tierId": "intermediate",
+    "rating": 1377,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/6p1/8/1R3K2/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "f5g6",
+      "h8g8",
+      "b5b8"
+    ]
+  },
+  {
+    "id": "int-25",
+    "tierId": "intermediate",
+    "rating": 1386,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/k7/8/2K1R3/8/7R/8/8 w - - 0 1",
+    "solutionUci": [
+      "e5e7",
+      "a7a6",
+      "h3a3"
+    ]
+  },
+  {
+    "id": "int-26",
+    "tierId": "intermediate",
+    "rating": 1395,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1Q6/8/8/k7/8/2K5/8/8 w - - 0 1",
+    "solutionUci": [
+      "b8b7",
+      "a5a4",
+      "b7a6"
+    ]
+  },
+  {
+    "id": "int-27",
+    "tierId": "intermediate",
+    "rating": 1405,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/8/2k3q1/6r1/1P6/K7 b - - 0 1",
+    "solutionUci": [
+      "c4b3",
+      "a1b1",
+      "g4d1"
+    ]
+  },
+  {
+    "id": "int-28",
+    "tierId": "intermediate",
+    "rating": 1414,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/7k/R2Q4/8/7K/8/8 w - - 0 1",
+    "solutionUci": [
+      "d5g2",
+      "h6h7",
+      "a5h5"
+    ]
+  },
+  {
+    "id": "int-29",
+    "tierId": "intermediate",
+    "rating": 1423,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1k6/8/3R4/K7/8/6R1/8/8 w - - 0 1",
+    "solutionUci": [
+      "a5b6",
+      "b8c8",
+      "g3g8"
+    ]
+  },
+  {
+    "id": "int-30",
+    "tierId": "intermediate",
+    "rating": 1432,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/7k/R7/2R5/5K2/8 w - - 0 1",
+    "solutionUci": [
+      "c3g3",
+      "h5h6",
+      "a4h4"
+    ]
+  },
+  {
+    "id": "int-31",
+    "tierId": "intermediate",
+    "rating": 1442,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/k7/7R/8/K7/8/4R3 w - - 0 1",
+    "solutionUci": [
+      "e1b1",
+      "a6a7",
+      "h5a5"
+    ]
+  },
+  {
+    "id": "int-32",
+    "tierId": "intermediate",
+    "rating": 1451,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/7k/8/7K/5R2/8/5R2 w - - 0 1",
+    "solutionUci": [
+      "f3f7",
+      "h6g6",
+      "f1f6"
+    ]
+  },
+  {
+    "id": "int-33",
+    "tierId": "intermediate",
+    "rating": 1460,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/k7/8/K7/Q7/5Q2 w - - 0 1",
+    "solutionUci": [
+      "f1f6",
+      "a5b5",
+      "a2d5"
+    ]
+  },
+  {
+    "id": "int-34",
+    "tierId": "intermediate",
+    "rating": 1469,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/8/7K/R1Q5/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "c4c7",
+      "h8g8",
+      "a4a8"
+    ]
+  },
+  {
+    "id": "int-35",
+    "tierId": "intermediate",
+    "rating": 1479,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/5R2/5R2/5K2/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "f5g6",
+      "h8g8",
+      "f7f8"
+    ]
+  },
+  {
+    "id": "int-3",
+    "tierId": "intermediate",
+    "rating": 1480,
+    "theme": "Mate in 2",
+    "titleEn": "Diagonal Battery Mate",
+    "titleFa": "مات با باتری قطری",
+    "hintEn": "Check with the queen to push the king toward the mating square.",
+    "hintFa": "با وزیر کیش دهید تا شاه به خانه مات برود.",
+    "fen": "5rk1/5ppp/8/8/8/2Q5/5PPP/6K1 w - - 0 1",
+    "solutionUci": [
+      "c3f6",
+      "g8h8",
+      "f6g7"
+    ]
+  },
+  {
+    "id": "int-36",
+    "tierId": "intermediate",
+    "rating": 1488,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2k5/1p6/Q7/K7/8/6Q1/8/8 w - - 0 1",
+    "solutionUci": [
+      "a6e6",
+      "c8d8",
+      "g3d6"
+    ]
+  },
+  {
+    "id": "int-37",
+    "tierId": "intermediate",
+    "rating": 1497,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "4Q3/7k/8/5K2/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "f5f6",
+      "h7h6",
+      "e8g6"
+    ]
+  },
+  {
+    "id": "int-38",
+    "tierId": "intermediate",
+    "rating": 1506,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/k7/7R/K7/8/5R2 w - - 0 1",
+    "solutionUci": [
+      "f1b1",
+      "a5a6",
+      "h4a4"
+    ]
+  },
+  {
+    "id": "int-39",
+    "tierId": "intermediate",
+    "rating": 1516,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2rq4/8/8/5k2/8/7K/8/8 b - - 0 1",
+    "solutionUci": [
+      "d8g5",
+      "h3h2",
+      "c8h8"
+    ]
+  },
+  {
+    "id": "int-40",
+    "tierId": "intermediate",
+    "rating": 1525,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "4R3/8/8/k7/6Q1/8/K7/8 w - - 0 1",
+    "solutionUci": [
+      "e8b8",
+      "a5a6",
+      "g4a4"
+    ]
+  },
+  {
+    "id": "int-41",
+    "tierId": "intermediate",
+    "rating": 1534,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/k7/8/8/K6R/R7/8 w - - 0 1",
+    "solutionUci": [
+      "h3b3",
+      "a6a5",
+      "a3b2"
+    ]
+  },
+  {
+    "id": "int-42",
+    "tierId": "intermediate",
+    "rating": 1543,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/3r4/8/k7/5r2/K7/8/8 b - - 0 1",
+    "solutionUci": [
+      "d7b7",
+      "a3a2",
+      "f4a4"
+    ]
+  },
+  {
+    "id": "int-43",
+    "tierId": "intermediate",
+    "rating": 1553,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/8/7K/1R6/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "h8g8",
+      "b4b8"
+    ]
+  },
+  {
+    "id": "int-4",
+    "tierId": "intermediate",
+    "rating": 1560,
+    "theme": "Promotion",
+    "titleEn": "Promote With Check",
+    "titleFa": "ترفیع پیاده همراه با کیش",
+    "hintEn": "Push your pawn to promote with a decisive advantage.",
+    "hintFa": "سرباز را به خانه هشتم برسانید و ترفیع دهید.",
+    "fen": "6k1/P4ppp/8/8/8/8/5PPP/6K1 w - - 0 1",
+    "solutionUci": [
+      "a7a8q"
+    ]
+  },
+  {
+    "id": "int-44",
+    "tierId": "intermediate",
+    "rating": 1562,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/k7/8/5R2/2K5/3R4 w - - 0 1",
+    "solutionUci": [
+      "f3b3",
+      "a5a4",
+      "d1a1"
+    ]
+  },
+  {
+    "id": "int-45",
+    "tierId": "intermediate",
+    "rating": 1571,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/8/2q4k/8/8/6K1 b - - 0 1",
+    "solutionUci": [
+      "h4g3",
+      "g1h1",
+      "c4f1"
+    ]
+  },
+  {
+    "id": "int-46",
+    "tierId": "intermediate",
+    "rating": 1580,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "5k2/8/3K4/1R1Q4/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "b5b7",
+      "f8e8",
+      "d5g8"
+    ]
+  },
+  {
+    "id": "clu-10",
+    "tierId": "club",
+    "rating": 1657,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/Q7/8/5K2/2n5/1N6/8/8 w - - 0 1",
+    "solutionUci": [
+      "f5f6",
+      "c4a3",
+      "a7g7"
+    ]
+  },
+  {
+    "id": "clu-11",
+    "tierId": "club",
+    "rating": 1666,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/8/7K/Q7/6N1/8/5n2/8 w - - 0 1",
+    "solutionUci": [
+      "h6g6",
+      "g8f8",
+      "a5d8"
+    ]
+  },
+  {
+    "id": "clu-12",
+    "tierId": "club",
+    "rating": 1675,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/1Q6/R7/5p1k/8/8/5K2/8 w - - 0 1",
+    "solutionUci": [
+      "b7g7",
+      "f5f4",
+      "a6h6"
+    ]
+  },
+  {
+    "id": "clu-1",
+    "tierId": "club",
+    "rating": 1680,
+    "theme": "Mate in 2",
+    "titleEn": "Rook Sacrifice Back Rank",
+    "titleFa": "قربانی رخ در ردیف آخر",
+    "hintEn": "Sacrifice your rook to pull the defender away from the back rank.",
+    "hintFa": "رخ را قربانی کنید تا مدافع ردیف آخر منحرف شود.",
+    "fen": "3r2k1/5ppp/8/8/8/8/5PPP/3R1QK1 w - - 0 1",
+    "solutionUci": [
+      "d1d8"
+    ]
+  },
+  {
+    "id": "clu-13",
+    "tierId": "club",
+    "rating": 1684,
+    "theme": "Sacrifice",
+    "titleEn": "Forcing Queen Sacrifice",
+    "titleFa": "قربانی اجباری وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/r7/5q2/5kN1/8/7K/8 b - - 0 1",
+    "solutionUci": [
+      "f5g4",
+      "h2h1",
+      "a6h6"
+    ]
+  },
+  {
+    "id": "clu-14",
+    "tierId": "club",
+    "rating": 1694,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/7p/R6K/8/1B6/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "h6h5",
+      "a5h5"
+    ]
+  },
+  {
+    "id": "clu-15",
+    "tierId": "club",
+    "rating": 1703,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/1B6/2p5/Q6K/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "c6c5",
+      "a5d8"
+    ]
+  },
+  {
+    "id": "clu-16",
+    "tierId": "club",
+    "rating": 1712,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k7/8/8/K3B3/B7/8/5b2/8 w - - 0 1",
+    "solutionUci": [
+      "a5a6",
+      "f2e1",
+      "a4c6"
+    ]
+  },
+  {
+    "id": "clu-17",
+    "tierId": "club",
+    "rating": 1721,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/3N4/8/n7/8/5k1b/7P/7K b - - 0 1",
+    "solutionUci": [
+      "f3f2",
+      "d7b8",
+      "h3g2"
+    ]
+  },
+  {
+    "id": "clu-18",
+    "tierId": "club",
+    "rating": 1731,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k3N3/3N4/8/K7/8/8/n7/8 w - - 0 1",
+    "solutionUci": [
+      "a5b6",
+      "a2b4",
+      "e8c7"
+    ]
+  },
+  {
+    "id": "clu-19",
+    "tierId": "club",
+    "rating": 1740,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/7k/8/2Qp4/5K2/8/5Q2 w - - 0 1",
+    "solutionUci": [
+      "c4g8",
+      "d4d3",
+      "f1h3"
+    ]
+  },
+  {
+    "id": "clu-20",
+    "tierId": "club",
+    "rating": 1749,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/8/2k5/P3q3/1n6/K7 b - - 0 1",
+    "solutionUci": [
+      "c4b3",
+      "a1b1",
+      "e3g1"
+    ]
+  },
+  {
+    "id": "clu-21",
+    "tierId": "club",
+    "rating": 1758,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/4R1p1/8/7K/7b/7R/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "h8g8",
+      "e7e8"
+    ]
+  },
+  {
+    "id": "clu-2",
+    "tierId": "club",
+    "rating": 1760,
+    "theme": "Double Check",
+    "titleEn": "Knight & Bishop Battery",
+    "titleFa": "کیش با هماهنگی اسب و فیل",
+    "hintEn": "Check on g6 to open the final mating blow.",
+    "hintFa": "روی g6 کیش دهید تا ضربه نهایی باز شود.",
+    "fen": "6k1/5p1p/6p1/8/3B4/8/5PPP/6K1 w - - 0 1",
+    "solutionUci": [
+      "d4g7",
+      "g8g7"
+    ]
+  },
+  {
+    "id": "clu-22",
+    "tierId": "club",
+    "rating": 1768,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1k6/pp6/3K1b2/8/8/R5Q1/8/8 w - - 0 1",
+    "solutionUci": [
+      "g3g8",
+      "f6d8",
+      "g8d8"
+    ]
+  },
+  {
+    "id": "clu-23",
+    "tierId": "club",
+    "rating": 1777,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Bishop)",
+    "titleFa": "مات در ۲ حرکت با فیل",
+    "hintEn": "Start with your bishop to force mate in 2 moves.",
+    "hintFa": "با فیل شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "Q7/7k/8/n6K/8/6B1/8/8 w - - 0 1",
+    "solutionUci": [
+      "g3e5",
+      "a5b3",
+      "a8h8"
+    ]
+  },
+  {
+    "id": "clu-24",
+    "tierId": "club",
+    "rating": 1786,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/k7/8/8/2K5/6R1/2Q2n2/8 w - - 0 1",
+    "solutionUci": [
+      "g3b3",
+      "f2d1",
+      "c2a2"
+    ]
+  },
+  {
+    "id": "clu-25",
+    "tierId": "club",
+    "rating": 1795,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/5K2/2Q5/8/4B3/3b4/8 w - - 0 1",
+    "solutionUci": [
+      "c5f8",
+      "h8h7",
+      "f8g7"
+    ]
+  },
+  {
+    "id": "clu-26",
+    "tierId": "club",
+    "rating": 1805,
+    "theme": "Sacrifice",
+    "titleEn": "Forcing Bishop Sacrifice",
+    "titleFa": "قربانی اجباری فیل",
+    "hintEn": "Start with your bishop to force mate in 2 moves.",
+    "hintFa": "با فیل شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1k6/p1p3B1/Q7/3Kn3/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "g7e5",
+      "b8a8",
+      "a6c8"
+    ]
+  },
+  {
+    "id": "clu-27",
+    "tierId": "club",
+    "rating": 1814,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/5q2/8/7k/6n1/1B6/6K1 b - - 0 1",
+    "solutionUci": [
+      "f6f1",
+      "g1h2",
+      "f1h1"
+    ]
+  },
+  {
+    "id": "clu-28",
+    "tierId": "club",
+    "rating": 1823,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Bishop)",
+    "titleFa": "مات در ۲ حرکت با فیل",
+    "hintEn": "Start with your bishop to force mate in 2 moves.",
+    "hintFa": "با فیل شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1B5k/8/8/7K/3n4/1Q6/8/8 w - - 0 1",
+    "solutionUci": [
+      "b8e5",
+      "h8h7",
+      "b3f7"
+    ]
+  },
+  {
+    "id": "clu-29",
+    "tierId": "club",
+    "rating": 1832,
+    "theme": "Sacrifice",
+    "titleEn": "Forcing Queen Sacrifice",
+    "titleFa": "قربانی اجباری وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/k1p5/8/K3Q3/8/8/3R4/8 w - - 0 1",
+    "solutionUci": [
+      "e5c7",
+      "a7a8",
+      "d2d8"
+    ]
+  },
+  {
+    "id": "clu-3",
+    "tierId": "club",
+    "rating": 1840,
+    "theme": "Mate in 2",
+    "titleEn": "Corridor Mate",
+    "titleFa": "مات در کریدور",
+    "hintEn": "Cut off the escape first with the queen check.",
+    "hintFa": "اول با کیش وزیر راه فرار را ببندید.",
+    "fen": "6k1/5ppp/6b1/8/8/8/1Q3PPP/6K1 w - - 0 1",
+    "solutionUci": [
+      "b2b8"
+    ]
+  },
+  {
+    "id": "clu-30",
+    "tierId": "club",
+    "rating": 1842,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Knight)",
+    "titleFa": "مات در ۲ حرکت با اسب",
+    "hintEn": "Start with your knight to force mate in 2 moves.",
+    "hintFa": "با اسب شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/1Q6/8/4K3/3Nn3/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "d4e6",
+      "e4c3",
+      "b7g7"
+    ]
+  },
+  {
+    "id": "clu-31",
+    "tierId": "club",
+    "rating": 1851,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Bishop)",
+    "titleFa": "مات در ۲ حرکت با فیل",
+    "hintEn": "Start with your bishop to force mate in 2 moves.",
+    "hintFa": "با فیل شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/2B3RK/8/8/n7/8/8 w - - 0 1",
+    "solutionUci": [
+      "c6d5",
+      "a3b1",
+      "g6g8"
+    ]
+  },
+  {
+    "id": "clu-32",
+    "tierId": "club",
+    "rating": 1860,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/k7/2q1b3/K7/8/8/8 b - - 0 1",
+    "solutionUci": [
+      "c5c2",
+      "a4a3",
+      "e5d6"
+    ]
+  },
+  {
+    "id": "clu-33",
+    "tierId": "club",
+    "rating": 1869,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/k7/4b3/4B3/KQ6/8/8 w - - 0 1",
+    "solutionUci": [
+      "a3a4",
+      "e5d4",
+      "b3b7"
+    ]
+  },
+  {
+    "id": "clu-34",
+    "tierId": "club",
+    "rating": 1879,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Bishop)",
+    "titleFa": "مات در ۲ حرکت با فیل",
+    "hintEn": "Start with your bishop to force mate in 2 moves.",
+    "hintFa": "با فیل شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/5B2/8/8/5b2/k4b2/8/K7 b - - 0 1",
+    "solutionUci": [
+      "f3e4",
+      "f7e8",
+      "f4e5"
+    ]
+  },
+  {
+    "id": "clu-35",
+    "tierId": "club",
+    "rating": 1888,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/8/3R1K1B/8/7p/8/8 w - - 0 1",
+    "solutionUci": [
+      "f5g6",
+      "h3h2",
+      "d5d8"
+    ]
+  },
+  {
+    "id": "clu-36",
+    "tierId": "club",
+    "rating": 1897,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/5K2/8/2Q2N2/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "c4c7",
+      "h8g8",
+      "c7g7"
+    ]
+  },
+  {
+    "id": "clu-37",
+    "tierId": "club",
+    "rating": 1906,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/8/8/7K/3Q4/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "g8f8",
+      "d4d8"
+    ]
+  },
+  {
+    "id": "clu-38",
+    "tierId": "club",
+    "rating": 1916,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/1B6/8/5r2/5k2/8/1q6/7K b - - 0 1",
+    "solutionUci": [
+      "f4g3",
+      "b7f3",
+      "b2h2"
+    ]
+  },
+  {
+    "id": "clu-39",
+    "tierId": "club",
+    "rating": 1925,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1B5k/8/8/1Q3K2/8/1p6/8/8 w - - 0 1",
+    "solutionUci": [
+      "f5g6",
+      "b3b2",
+      "b5e8"
+    ]
+  },
+  {
+    "id": "clu-40",
+    "tierId": "club",
+    "rating": 1934,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "5k2/8/7K/8/2Q2B2/5p2/8/8 w - - 0 1",
+    "solutionUci": [
+      "c4e6",
+      "f3f2",
+      "f4d6"
+    ]
+  },
+  {
+    "id": "clu-41",
+    "tierId": "club",
+    "rating": 1943,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k7/p7/3b4/KQ6/8/5R2/8/8 w - - 0 1",
+    "solutionUci": [
+      "a5a6",
+      "d6c7",
+      "b5b7"
+    ]
+  },
+  {
+    "id": "clu-4",
+    "tierId": "club",
+    "rating": 1950,
+    "theme": "Mate in 2",
+    "titleEn": "Queen & Knight Mate",
+    "titleFa": "مات ترکیبی وزیر و اسب",
+    "hintEn": "Check on h7 supported by the knight.",
+    "hintFa": "با حمایت اسب روی h7 کیش دهید.",
+    "fen": "5rk1/5ppp/8/6N1/8/7Q/5PPP/6K1 w - - 0 1",
+    "solutionUci": [
+      "h3h7"
+    ]
+  },
+  {
+    "id": "clu-42",
+    "tierId": "club",
+    "rating": 1953,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/7p/5K2/2p5/5B2/3B4/8/8 w - - 0 1",
+    "solutionUci": [
+      "f6f7",
+      "c5c4",
+      "f4e5"
+    ]
+  },
+  {
+    "id": "clu-43",
+    "tierId": "club",
+    "rating": 1962,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6R1/k7/8/8/K3n3/3Q4/8/8 w - - 0 1",
+    "solutionUci": [
+      "g8g7",
+      "a7a8",
+      "d3d8"
+    ]
+  },
+  {
+    "id": "clu-44",
+    "tierId": "club",
+    "rating": 1971,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2k5/8/pR6/K7/8/5R2/8/8 w - - 0 1",
+    "solutionUci": [
+      "f3f7",
+      "c8d8",
+      "b6b8"
+    ]
+  },
+  {
+    "id": "clu-45",
+    "tierId": "club",
+    "rating": 1980,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "5k2/4p3/8/3K2Q1/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "d5e6",
+      "f8e8",
+      "g5e7"
+    ]
+  },
+  {
+    "id": "mas-10",
+    "tierId": "master",
+    "rating": 2057,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2k5/8/K4Q2/6R1/8/8/1b6/8 w - - 0 1",
+    "solutionUci": [
+      "f6d6",
+      "b2a3",
+      "g5g8"
+    ]
+  },
+  {
+    "id": "mas-11",
+    "tierId": "master",
+    "rating": 2066,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Knight)",
+    "titleFa": "مات در ۲ حرکت با اسب",
+    "hintEn": "Start with your knight to force mate in 2 moves.",
+    "hintFa": "با اسب شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2N5/7k/8/8/3Q3K/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "c8e7",
+      "h7h6",
+      "d4h8"
+    ]
+  },
+  {
+    "id": "mas-12",
+    "tierId": "master",
+    "rating": 2075,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/B5p1/8/p4K2/2R5/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "f5g6",
+      "a5a4",
+      "c4c8"
+    ]
+  },
+  {
+    "id": "mas-1",
+    "tierId": "master",
+    "rating": 2080,
+    "theme": "Mate in 2",
+    "titleEn": "Anastasia's Mate",
+    "titleFa": "مات آناستازیا",
+    "hintEn": "Sacrifice the queen on h7 to open the h-file for the rook.",
+    "hintFa": "وزیر را روی h7 قربانی کنید تا ستون h برای رخ باز شود.",
+    "fen": "7k/4N1pp/8/8/8/7Q/5PK1/R7 w - - 0 1",
+    "solutionUci": [
+      "h3h7",
+      "h8h7",
+      "a1h1"
+    ]
+  },
+  {
+    "id": "mas-13",
+    "tierId": "master",
+    "rating": 2084,
+    "theme": "Sacrifice",
+    "titleEn": "Forcing Queen Sacrifice",
+    "titleFa": "قربانی اجباری وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2k5/8/4K3/Qb6/8/1R6/8/8 w - - 0 1",
+    "solutionUci": [
+      "a5b5",
+      "c8c7",
+      "b5d7"
+    ]
+  },
+  {
+    "id": "mas-14",
+    "tierId": "master",
+    "rating": 2094,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/R3p3/7K/1N6/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "e6e5",
+      "a6a8"
+    ]
+  },
+  {
+    "id": "mas-15",
+    "tierId": "master",
+    "rating": 2103,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/3Bb3/1Q5K/8/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "b6g6",
+      "g8f8",
+      "g6e8"
+    ]
+  },
+  {
+    "id": "mas-16",
+    "tierId": "master",
+    "rating": 2112,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1k6/8/3K3Q/7p/2R5/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "c4c7",
+      "h5h4",
+      "h6f8"
+    ]
+  },
+  {
+    "id": "mas-17",
+    "tierId": "master",
+    "rating": 2121,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/2B5/2r5/7k/6q1/8/5K2 b - - 0 1",
+    "solutionUci": [
+      "c5c2",
+      "c6b7",
+      "g3f2"
+    ]
+  },
+  {
+    "id": "mas-18",
+    "tierId": "master",
+    "rating": 2131,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k7/8/3Q4/2K5/8/2R5/8/8 w - - 0 1",
+    "solutionUci": [
+      "c5c6",
+      "a8a7",
+      "c3a3"
+    ]
+  },
+  {
+    "id": "mas-19",
+    "tierId": "master",
+    "rating": 2140,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Knight)",
+    "titleFa": "مات در ۲ حرکت با اسب",
+    "hintEn": "Start with your knight to force mate in 2 moves.",
+    "hintFa": "با اسب شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/4Q3/8/7K/5bN1/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "g4f6",
+      "g8h8",
+      "e7f8"
+    ]
+  },
+  {
+    "id": "mas-20",
+    "tierId": "master",
+    "rating": 2149,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k7/8/2K5/2n5/1B3Q2/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "f4c7",
+      "c5a4",
+      "c7b7"
+    ]
+  },
+  {
+    "id": "mas-21",
+    "tierId": "master",
+    "rating": 2158,
+    "theme": "Sacrifice",
+    "titleEn": "Forcing Queen Sacrifice",
+    "titleFa": "قربانی اجباری وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/7p/5b2/7K/3B4/5Q2/8/8 w - - 0 1",
+    "solutionUci": [
+      "f3f6",
+      "h8g8",
+      "f6g7"
+    ]
+  },
+  {
+    "id": "mas-22",
+    "tierId": "master",
+    "rating": 2168,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/3B2p1/1p6/5K2/8/5Q2/8/8 w - - 0 1",
+    "solutionUci": [
+      "f5g6",
+      "h8g8",
+      "f3a8"
+    ]
+  },
+  {
+    "id": "mas-23",
+    "tierId": "master",
+    "rating": 2177,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2k5/1pp4n/4KN2/6R1/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "g5g8",
+      "h7f8",
+      "g8f8"
+    ]
+  },
+  {
+    "id": "mas-2",
+    "tierId": "master",
+    "rating": 2180,
+    "theme": "Sacrifice",
+    "titleEn": "Greek Gift Prelude",
+    "titleFa": "ضربه کلاسیک هدیه یونانی",
+    "hintEn": "Crash through on h7 with your bishop.",
+    "hintFa": "با فیل به خانه h7 حمله کنید.",
+    "fen": "r1bq1rk1/ppp2ppp/2n2n2/3pp3/1b6/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 7",
+    "solutionUci": [
+      "d3h7"
+    ]
+  },
+  {
+    "id": "mas-24",
+    "tierId": "master",
+    "rating": 2186,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Bishop)",
+    "titleFa": "مات در ۲ حرکت با فیل",
+    "hintEn": "Start with your bishop to force mate in 2 moves.",
+    "hintFa": "با فیل شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/B5RK/8/1p6/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "a6c4",
+      "b4b3",
+      "g6g8"
+    ]
+  },
+  {
+    "id": "mas-25",
+    "tierId": "master",
+    "rating": 2195,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k7/3Q1b1B/8/K7/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "a5b6",
+      "f7e6",
+      "d7b7"
+    ]
+  },
+  {
+    "id": "mas-26",
+    "tierId": "master",
+    "rating": 2205,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "5k2/8/3K4/2p1Q3/4R3/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "e4g4",
+      "c5c4",
+      "e5e7"
+    ]
+  },
+  {
+    "id": "mas-27",
+    "tierId": "master",
+    "rating": 2214,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Knight)",
+    "titleFa": "مات در ۲ حرکت با اسب",
+    "hintEn": "Start with your knight to force mate in 2 moves.",
+    "hintFa": "با اسب شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6Nk/8/7K/6Bp/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "g8e7",
+      "h5h4",
+      "g5f6"
+    ]
+  },
+  {
+    "id": "mas-28",
+    "tierId": "master",
+    "rating": 2223,
+    "theme": "Sacrifice",
+    "titleEn": "Forcing King Sacrifice",
+    "titleFa": "قربانی اجباری شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/7N/6n1/7K/1R6/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "h8g8",
+      "b4b8"
+    ]
+  },
+  {
+    "id": "mas-29",
+    "tierId": "master",
+    "rating": 2232,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2k5/Rp1pQ1b1/8/K7/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "a7a8",
+      "c8c7",
+      "e7c5"
+    ]
+  },
+  {
+    "id": "mas-30",
+    "tierId": "master",
+    "rating": 2242,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/3N3k/3Q4/4p2K/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "d6f8",
+      "e5e4",
+      "d7f6"
+    ]
+  },
+  {
+    "id": "mas-31",
+    "tierId": "master",
+    "rating": 2251,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/8/8/3P1k2/8/1r6/7K b - - 0 1",
+    "solutionUci": [
+      "f4g3",
+      "d4d5",
+      "b2b1"
+    ]
+  },
+  {
+    "id": "mas-3",
+    "tierId": "master",
+    "rating": 2260,
+    "theme": "Mate in 2",
+    "titleEn": "Legal's Finish",
+    "titleFa": "ضربه پایانی لِگال",
+    "hintEn": "Take f7 with the bishop to force the king out.",
+    "hintFa": "با فیل سرباز f7 را بزنید.",
+    "fen": "r2qkb1r/ppp2ppp/2np4/4N3/2B1P1b1/2N5/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+    "solutionUci": [
+      "c4f7",
+      "e8e7",
+      "c3d5"
+    ]
+  },
+  {
+    "id": "mas-32",
+    "tierId": "master",
+    "rating": 2260,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2N4k/8/p7/7K/4R3/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "a6a5",
+      "e4e8"
+    ]
+  },
+  {
+    "id": "mas-33",
+    "tierId": "master",
+    "rating": 2269,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "2k5/8/6R1/4K3/8/3Q4/8/8 w - - 0 1",
+    "solutionUci": [
+      "g6g7",
+      "c8b8",
+      "d3d8"
+    ]
+  },
+  {
+    "id": "mas-34",
+    "tierId": "master",
+    "rating": 2279,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Bishop)",
+    "titleFa": "مات در ۲ حرکت با فیل",
+    "hintEn": "Start with your bishop to force mate in 2 moves.",
+    "hintFa": "با فیل شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/8/k7/8/K1p5/8/6Q1/2B5 w - - 0 1",
+    "solutionUci": [
+      "c1e3",
+      "c4c3",
+      "g2c6"
+    ]
+  },
+  {
+    "id": "mas-35",
+    "tierId": "master",
+    "rating": 2288,
+    "theme": "Sacrifice",
+    "titleEn": "Forcing King Sacrifice",
+    "titleFa": "قربانی اجباری شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/R6R/3n4/4K3/8/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "e5d6",
+      "g8f8",
+      "a7a8"
+    ]
+  },
+  {
+    "id": "mas-36",
+    "tierId": "master",
+    "rating": 2297,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Knight)",
+    "titleFa": "مات در ۲ حرکت با اسب",
+    "hintEn": "Start with your knight to force mate in 2 moves.",
+    "hintFa": "با اسب شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k7/p4p2/K7/8/3N4/1R6/8/8 w - - 0 1",
+    "solutionUci": [
+      "d4c6",
+      "f7f6",
+      "b3b8"
+    ]
+  },
+  {
+    "id": "mas-37",
+    "tierId": "master",
+    "rating": 2306,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/k6B/8/2K5/1Q6/8/2p5/8 w - - 0 1",
+    "solutionUci": [
+      "b4b6",
+      "a7a8",
+      "h7e4"
+    ]
+  },
+  {
+    "id": "mas-38",
+    "tierId": "master",
+    "rating": 2316,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "k7/p6p/8/1RK5/7R/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h4h6",
+      "a7a6",
+      "h6a6"
+    ]
+  },
+  {
+    "id": "mas-39",
+    "tierId": "master",
+    "rating": 2325,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/8/5B2/4K3/1Q6/8/7p/8 w - - 0 1",
+    "solutionUci": [
+      "b4e7",
+      "h2h1q",
+      "e7g7"
+    ]
+  },
+  {
+    "id": "mas-40",
+    "tierId": "master",
+    "rating": 2334,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "8/5q1q/7k/8/8/7K/3N4/8 b - - 0 1",
+    "solutionUci": [
+      "f7f2",
+      "h3g4",
+      "h7f5"
+    ]
+  },
+  {
+    "id": "mas-41",
+    "tierId": "master",
+    "rating": 2343,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Queen)",
+    "titleFa": "مات در ۲ حرکت با وزیر",
+    "hintEn": "Start with your queen to force mate in 2 moves.",
+    "hintFa": "با وزیر شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/8/5K2/7b/2R5/Q7/8/8 w - - 0 1",
+    "solutionUci": [
+      "a3f8",
+      "h8h7",
+      "f8g7"
+    ]
+  },
+  {
+    "id": "mas-42",
+    "tierId": "master",
+    "rating": 2353,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (King)",
+    "titleFa": "مات در ۲ حرکت با شاه",
+    "hintEn": "Start with your king to force mate in 2 moves.",
+    "hintFa": "با شاه شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "7k/p7/2R5/7K/5N2/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5g6",
+      "a7a6",
+      "c6c8"
+    ]
+  },
+  {
+    "id": "mas-4",
+    "tierId": "master",
+    "rating": 2360,
+    "theme": "Mate in 2",
+    "titleEn": "Deflection on the 8th",
+    "titleFa": "انحراف در ردیف هشتم",
+    "hintEn": "Force the mate with a queen sacrifice on e8.",
+    "hintFa": "با قربانی وزیر روی e8 مات را اجباری کنید.",
+    "fen": "3rr1k1/5ppp/8/8/8/8/5PPP/3QR1K1 w - - 0 1",
+    "solutionUci": [
+      "e1e8",
+      "d8e8",
+      "d1d8"
+    ]
+  },
+  {
+    "id": "mas-43",
+    "tierId": "master",
+    "rating": 2362,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6k1/8/4K3/2p1B3/8/3R4/8/8 w - - 0 1",
+    "solutionUci": [
+      "d3h3",
+      "c5c4",
+      "h3h8"
+    ]
+  },
+  {
+    "id": "mas-44",
+    "tierId": "master",
+    "rating": 2371,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "1r6/5k2/1r6/8/7K/8/8/8 b - - 0 1",
+    "solutionUci": [
+      "b6g6",
+      "h4h5",
+      "b8h8"
+    ]
+  },
+  {
+    "id": "mas-45",
+    "tierId": "master",
+    "rating": 2380,
+    "theme": "Mate in 2",
+    "titleEn": "Mate in 2 (Rook)",
+    "titleFa": "مات در ۲ حرکت با رخ",
+    "hintEn": "Start with your rook to force mate in 2 moves.",
+    "hintFa": "با رخ شروع کنید تا مات در ۲ حرکت قطعی شود.",
+    "fen": "6R1/8/7k/8/8/7K/8/R7 w - - 0 1",
+    "solutionUci": [
+      "a1a7",
+      "h6h5",
+      "a7h7"
+    ]
+  },
+  {
+    "id": "gm-1",
+    "tierId": "grandmaster",
+    "rating": 2450,
+    "theme": "Mate in 2",
+    "titleEn": "Morphy's Opera Finale",
+    "titleFa": "فینال اپرای پل مورفی",
+    "hintEn": "Sacrifice the queen on b8 to unleash the rook mate.",
+    "hintFa": "وزیر را روی b8 قربانی کنید تا رخ مات کند.",
+    "fen": "1n2kb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 w k - 0 16",
+    "solutionUci": [
+      "d1d8"
+    ]
+  },
+  {
+    "id": "gm-10",
+    "tierId": "grandmaster",
+    "rating": 2457,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "4k3/3Rpp2/5RQ1/8/8/8/2K5/8 w - - 0 1",
+    "solutionUci": [
+      "d7e7",
+      "e8f8",
+      "e7d7",
+      "f8e8",
+      "g6f7"
+    ]
+  },
+  {
+    "id": "gm-11",
+    "tierId": "grandmaster",
+    "rating": 2466,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "8/2k5/8/b1r5/8/3N4/2q2P2/6K1 b - - 0 1",
+    "solutionUci": [
+      "c5g5",
+      "g1h1",
+      "c2d3",
+      "h1h2",
+      "d3h7"
+    ]
+  },
+  {
+    "id": "gm-12",
+    "tierId": "grandmaster",
+    "rating": 2475,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/3pk3/3R4/3B4/1K6/2Q5/8/8 w - - 0 1",
+    "solutionUci": [
+      "c3f6",
+      "e7e8",
+      "d5c6",
+      "d7c6",
+      "d6d8"
+    ]
+  },
+  {
+    "id": "gm-13",
+    "tierId": "grandmaster",
+    "rating": 2484,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "7k/6pp/4p3/8/2N1R3/7Q/8/2K5 w - - 0 1",
+    "solutionUci": [
+      "h3e6",
+      "h7h5",
+      "e6g6",
+      "h8g8",
+      "e4e8"
+    ]
+  },
+  {
+    "id": "gm-14",
+    "tierId": "grandmaster",
+    "rating": 2494,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/8/5k2/2qr4/8/8/2N1PP2/4K3 b - - 0 1",
+    "solutionUci": [
+      "c5c3",
+      "e1f1",
+      "c3h3",
+      "f1g1",
+      "d5g5"
+    ]
+  },
+  {
+    "id": "gm-15",
+    "tierId": "grandmaster",
+    "rating": 2503,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/7k/8/1R6/1Q3r2/1B6/1K6/8 w - - 0 1",
+    "solutionUci": [
+      "b4f4",
+      "h7h8",
+      "f4g3",
+      "h8h7",
+      "b5h5"
+    ]
+  },
+  {
+    "id": "gm-16",
+    "tierId": "grandmaster",
+    "rating": 2512,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "1k6/8/3q4/8/4b3/3rR3/7P/6K1 b - - 0 1",
+    "solutionUci": [
+      "d3e3",
+      "g1f1",
+      "d6b4",
+      "f1g1",
+      "b4e1"
+    ]
+  },
+  {
+    "id": "gm-2",
+    "tierId": "grandmaster",
+    "rating": 2520,
+    "theme": "Mate in 3",
+    "titleEn": "Evergreen Sacrifice",
+    "titleFa": "قربانی جاودانه",
+    "hintEn": "Deliver the forcing queen check on d7 first.",
+    "hintFa": "با کیش وزیر روی d7 شروع کنید.",
+    "fen": "r3k2r/ppp2ppp/8/8/8/3Q4/PPP2PPP/3RK2R w Kkq - 0 1",
+    "solutionUci": [
+      "d3d7",
+      "e8f8",
+      "d7d8",
+      "a8d8",
+      "d1d8"
+    ]
+  },
+  {
+    "id": "gm-17",
+    "tierId": "grandmaster",
+    "rating": 2521,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "8/7k/Q7/3r4/7B/4R3/8/K7 w - - 0 1",
+    "solutionUci": [
+      "e3e7",
+      "h7h8",
+      "a6c8",
+      "d5d8",
+      "c8d8"
+    ]
+  },
+  {
+    "id": "gm-18",
+    "tierId": "grandmaster",
+    "rating": 2531,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/8/5k2/8/4r3/2q5/5K2/8 b - - 0 1",
+    "solutionUci": [
+      "c3e3",
+      "f2g2",
+      "e4g4",
+      "g2h1",
+      "e3h6"
+    ]
+  },
+  {
+    "id": "gm-19",
+    "tierId": "grandmaster",
+    "rating": 2540,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "k7/8/1q6/8/2r5/8/4R2K/r7 b - - 0 1",
+    "solutionUci": [
+      "b6g1",
+      "h2h3",
+      "a1a3",
+      "e2e3",
+      "a3e3"
+    ]
+  },
+  {
+    "id": "gm-20",
+    "tierId": "grandmaster",
+    "rating": 2549,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "8/7k/3r4/BQ6/3R4/8/5K2/8 w - - 0 1",
+    "solutionUci": [
+      "d4d6",
+      "h7h8",
+      "b5g5",
+      "h8h7",
+      "d6h6"
+    ]
+  },
+  {
+    "id": "gm-21",
+    "tierId": "grandmaster",
+    "rating": 2558,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/8/k7/8/2nr4/q1P5/7K/8 b - - 0 1",
+    "solutionUci": [
+      "a3c3",
+      "h2h1",
+      "d4g4",
+      "h1h2",
+      "c3h8"
+    ]
+  },
+  {
+    "id": "gm-22",
+    "tierId": "grandmaster",
+    "rating": 2568,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/2k5/1r6/8/8/q7/N1n2K2/8 b - - 0 1",
+    "solutionUci": [
+      "a3e3",
+      "f2g2",
+      "b6g6",
+      "g2h1",
+      "e3h6"
+    ]
+  },
+  {
+    "id": "gm-23",
+    "tierId": "grandmaster",
+    "rating": 2577,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "2Q2R2/4N1k1/8/8/5n2/8/8/2K5 w - - 0 1",
+    "solutionUci": [
+      "f8f4",
+      "g7h7",
+      "f4g4",
+      "h7h6",
+      "c8h8"
+    ]
+  },
+  {
+    "id": "gm-24",
+    "tierId": "grandmaster",
+    "rating": 2586,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "6k1/N2Q1p1p/8/8/1R1K1p2/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "d7d8",
+      "g8g7",
+      "d8g5",
+      "g7h8",
+      "b4b8"
+    ]
+  },
+  {
+    "id": "gm-25",
+    "tierId": "grandmaster",
+    "rating": 2595,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "B6k/6p1/1R6/3n4/4K3/3Q4/8/8 w - - 0 1",
+    "solutionUci": [
+      "d3d5",
+      "h8h7",
+      "d5h5",
+      "h7g8",
+      "b6b8"
+    ]
+  },
+  {
+    "id": "gm-3",
+    "tierId": "grandmaster",
+    "rating": 2600,
+    "theme": "Mate in 2",
+    "titleEn": "Back-Rank Zugzwang",
+    "titleFa": "ضربه دقیق ردیف آخر",
+    "hintEn": "Check with the queen to win the game on the spot.",
+    "hintFa": "با کیش وزیر بازی را تمام کنید.",
+    "fen": "r5k1/5ppp/8/8/8/8/1Q3PPP/4R1K1 w - - 0 1",
+    "solutionUci": [
+      "b2b8",
+      "a8b8",
+      "e1e8"
+    ]
+  },
+  {
+    "id": "gm-26",
+    "tierId": "grandmaster",
+    "rating": 2605,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "2B5/2p3k1/8/3Q4/8/1R6/8/1K6 w - - 0 1",
+    "solutionUci": [
+      "b3g3",
+      "g7h8",
+      "b1a1",
+      "h8h7",
+      "d5h1"
+    ]
+  },
+  {
+    "id": "gm-27",
+    "tierId": "grandmaster",
+    "rating": 2614,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "7k/7p/2B1R3/4r2Q/8/3K4/8/8 w - - 0 1",
+    "solutionUci": [
+      "h5e5",
+      "h8g8",
+      "e5c7",
+      "g8h8",
+      "e6e8"
+    ]
+  },
+  {
+    "id": "gm-28",
+    "tierId": "grandmaster",
+    "rating": 2623,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/6k1/2p4N/R7/8/1K1Q4/8/8 w - - 0 1",
+    "solutionUci": [
+      "d3g3",
+      "g7h8",
+      "g3c7",
+      "c6c5",
+      "a5a8"
+    ]
+  },
+  {
+    "id": "gm-29",
+    "tierId": "grandmaster",
+    "rating": 2632,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "8/5k2/2p5/4Q3/2RN4/8/8/3K4 w - - 0 1",
+    "solutionUci": [
+      "c4c6",
+      "f7g8",
+      "e5e7",
+      "g8h8",
+      "c6c8"
+    ]
+  },
+  {
+    "id": "gm-30",
+    "tierId": "grandmaster",
+    "rating": 2642,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "1k6/8/8/3n4/q4R2/8/5K2/1r6 b - - 0 1",
+    "solutionUci": [
+      "a4f4",
+      "f2g2",
+      "d5e3",
+      "g2h3",
+      "b1h1"
+    ]
+  },
+  {
+    "id": "gm-31",
+    "tierId": "grandmaster",
+    "rating": 2651,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "6k1/5pp1/1R6/p7/3QKN2/8/8/8 w - - 0 1",
+    "solutionUci": [
+      "d4d8",
+      "g8h7",
+      "d8h4",
+      "h7g8",
+      "b6b8"
+    ]
+  },
+  {
+    "id": "gm-32",
+    "tierId": "grandmaster",
+    "rating": 2660,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "1B3k2/1R2ppp1/1r6/4Q3/8/8/8/5K2 w - - 0 1",
+    "solutionUci": [
+      "e5e7",
+      "f8g8",
+      "e7f7",
+      "g8h8",
+      "f7g7"
+    ]
+  },
+  {
+    "id": "gm-33",
+    "tierId": "grandmaster",
+    "rating": 2669,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "8/8/8/4k1q1/8/4N1q1/3PPPr1/4K3 b - - 0 1",
+    "solutionUci": [
+      "g2g1",
+      "e3f1",
+      "g1f1",
+      "e1f1",
+      "g3g1"
+    ]
+  },
+  {
+    "id": "gm-34",
+    "tierId": "grandmaster",
+    "rating": 2679,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Bishop)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (فیل)",
+    "hintEn": "Calculate the forcing sequence starting with your bishop.",
+    "hintFa": "دنباله اجباری را با فیل محاسبه کنید.",
+    "fen": "1QR5/7k/n7/3B4/8/8/8/2K5 w - - 0 1",
+    "solutionUci": [
+      "d5e4",
+      "h7h6",
+      "b8e5",
+      "a6c7",
+      "c8h8"
+    ]
+  },
+  {
+    "id": "gm-35",
+    "tierId": "grandmaster",
+    "rating": 2688,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "8/6k1/B1Q5/2Rr4/8/8/8/2K5 w - - 0 1",
+    "solutionUci": [
+      "c5d5",
+      "g7h8",
+      "d5g5",
+      "h8h7",
+      "c6h1"
+    ]
+  },
+  {
+    "id": "gm-36",
+    "tierId": "grandmaster",
+    "rating": 2697,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "8/5k2/8/3p4/6R1/3KQ3/8/8 w - - 0 1",
+    "solutionUci": [
+      "g4f4",
+      "f7g8",
+      "e3g1",
+      "g8h8",
+      "f4h4"
+    ]
+  },
+  {
+    "id": "gm-4",
+    "tierId": "grandmaster",
+    "rating": 2700,
+    "theme": "Mate in 3",
+    "titleEn": "Double Rook Storm",
+    "titleFa": "طوفان دو رخ",
+    "hintEn": "Drive the king with the rook check on the back rank.",
+    "hintFa": "با کیش رخ در ردیف آخر حمله را آغاز کنید.",
+    "fen": "4rk2/5ppp/8/8/8/8/5PPP/R3R1K1 w - - 0 1",
+    "solutionUci": [
+      "a1a8",
+      "e8a8",
+      "e1e8"
+    ]
+  },
+  {
+    "id": "gm-37",
+    "tierId": "grandmaster",
+    "rating": 2706,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "3B3k/4p1p1/1Q6/8/K7/3R4/8/8 w - - 0 1",
+    "solutionUci": [
+      "d3h3",
+      "h8g8",
+      "b6e6",
+      "g8f8",
+      "h3h8"
+    ]
+  },
+  {
+    "id": "gm-38",
+    "tierId": "grandmaster",
+    "rating": 2716,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "6k1/2R1ppp1/QR6/8/8/5K2/8/8 w - - 0 1",
+    "solutionUci": [
+      "a6c8",
+      "g8h7",
+      "c8h3",
+      "h7g8",
+      "b6b8"
+    ]
+  },
+  {
+    "id": "gm-39",
+    "tierId": "grandmaster",
+    "rating": 2725,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "8/6k1/6B1/8/KR3n2/5Q2/8/8 w - - 0 1",
+    "solutionUci": [
+      "b4f4",
+      "g7h8",
+      "f3b7",
+      "h8g8",
+      "b7h7"
+    ]
+  },
+  {
+    "id": "gm-40",
+    "tierId": "grandmaster",
+    "rating": 2734,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "4k3/4pp2/8/2r2R1Q/8/5Q2/8/K7 w - - 0 1",
+    "solutionUci": [
+      "f5c5",
+      "e8f8",
+      "f3a8",
+      "f8g7",
+      "a8h8"
+    ]
+  },
+  {
+    "id": "gm-41",
+    "tierId": "grandmaster",
+    "rating": 2743,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/6k1/n5B1/7R/1Q6/5K2/8/8 w - - 0 1",
+    "solutionUci": [
+      "b4e7",
+      "g7g8",
+      "f3e2",
+      "a6c7",
+      "e7f7"
+    ]
+  },
+  {
+    "id": "gm-42",
+    "tierId": "grandmaster",
+    "rating": 2753,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "8/5k2/Q1n5/N7/4R3/8/8/5K2 w - - 0 1",
+    "solutionUci": [
+      "a6c6",
+      "f7g8",
+      "e4e7",
+      "g8h8",
+      "c6a8"
+    ]
+  },
+  {
+    "id": "gm-43",
+    "tierId": "grandmaster",
+    "rating": 2762,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "2B4k/6p1/6R1/3n4/6Q1/8/8/5K2 w - - 0 1",
+    "solutionUci": [
+      "g4h4",
+      "h8g8",
+      "c8e6",
+      "g8f8",
+      "h4d8"
+    ]
+  },
+  {
+    "id": "gm-44",
+    "tierId": "grandmaster",
+    "rating": 2771,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Rook)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (رخ)",
+    "hintEn": "Calculate the forcing sequence starting with your rook.",
+    "hintFa": "دنباله اجباری را با رخ محاسبه کنید.",
+    "fen": "4B3/2n3k1/2Q2R2/8/8/8/3K4/8 w - - 0 1",
+    "solutionUci": [
+      "f6g6",
+      "g7h8",
+      "c6a4",
+      "h8h7",
+      "a4h4"
+    ]
+  },
+  {
+    "id": "gm-45",
+    "tierId": "grandmaster",
+    "rating": 2780,
+    "theme": "Mate in 3",
+    "titleEn": "GM Mate in 3 (Queen)",
+    "titleFa": "مات استادبزرگی در ۳ حرکت (وزیر)",
+    "hintEn": "Calculate the forcing sequence starting with your queen.",
+    "hintFa": "دنباله اجباری را با وزیر محاسبه کنید.",
+    "fen": "k7/8/8/2r3q1/5N2/7b/5K2/8 b - - 0 1",
+    "solutionUci": [
+      "g5f4",
+      "f2g1",
+      "a8a7",
+      "g1h1",
+      "c5c1"
+    ]
+  }
+]

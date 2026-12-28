@@ -225,15 +225,25 @@
         <div class="summary-stats">
           <div>
             <span class="muted" data-i18n="roadmapProgress">Roadmap Progress</span>
-            <div class="stat-big" id="roadmapSolvedCount">0 / 24</div>
+            <div class="stat-big" id="roadmapSolvedCount">0 / 240</div>
           </div>
-          <div>
-            <span class="muted" data-i18n="estimatedElo">Puzzle Rating</span>
-            <div class="stat-big" id="estimatedEloValue">400</div>
+          <div class="summary-right">
+            <div>
+              <span class="muted" data-i18n="estimatedElo">Puzzle Rating</span>
+              <div class="stat-big" id="estimatedEloValue">400</div>
+            </div>
+            <button id="randomPuzzleBtn" class="btn btn-primary btn-sm nowrap" data-i18n="randomPuzzle">🎲 Random Unsolved</button>
           </div>
         </div>
         <div class="progress-track">
           <div class="progress-fill" id="roadmapProgressFill" style="width: 0%;"></div>
+        </div>
+        <div class="roadmap-filters">
+          <div id="themeFilterChips" class="filter-chips"></div>
+          <label class="hide-solved-toggle">
+            <input type="checkbox" id="hideSolvedChk" />
+            <span data-i18n="hideSolved">Hide solved</span>
+          </label>
         </div>
       </div>
 

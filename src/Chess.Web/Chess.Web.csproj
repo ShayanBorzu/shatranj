@@ -8,4 +8,7 @@
   <ItemGroup>
     <ProjectReference Include="..\Chess.Engine\Chess.Engine.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Data\puzzles.json" />
+  </ItemGroup>
 </Project>

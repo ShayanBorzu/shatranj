@@ -83,6 +83,12 @@
       dailyMeta: "Date (UTC): {date} · {theme}",
       roadmapProgress: "Roadmap Progress",
       estimatedElo: "Puzzle Rating",
+      randomPuzzle: "🎲 Random Unsolved",
+      hideSolved: "Hide solved",
+      allThemes: "All",
+      showAllCount: "Show all ({count})",
+      showLess: "Show less",
+      noFilterMatches: "No puzzles match this filter.",
       roadmapBtn: "Roadmap",
       hint: "Hint",
       retry: "Retry",
@@ -215,6 +221,12 @@
       dailyMeta: "تاریخ (UTC): {date} · {theme}",
       roadmapProgress: "پیشرفت مسیر",
       estimatedElo: "ریتینگ پازل",
+      randomPuzzle: "🎲 پازل تصادفی",
+      hideSolved: "مخفی کردن حل‌شده‌ها",
+      allThemes: "همه",
+      showAllCount: "نمایش همه ({count})",
+      showLess: "نمایش کمتر",
+      noFilterMatches: "پازلی با این فیلتر پیدا نشد.",
       roadmapBtn: "مسیر",
       hint: "راهنمایی",
       retry: "تلاش مجدد",
@@ -366,7 +378,10 @@
     authToken: localStorage.getItem("chess_auth_token") || null,
     currentUser: null,
     authMode: "login",
-    lbSort: "elo"
+    lbSort: "elo",
+    puzzleThemeFilter: "all",
+    puzzleHideSolved: false,
+    expandedTiers: new Set()
   };
 
   // --- DOM Helpers ---
@@ -944,15 +959,56 @@
     let maxSolvedRating = 400;
     let solvedCount = 0;
 
+    // Collect distinct themes across all 240 puzzles for filter chips
+    const themeCounts = new Map();
+    for (const tier of state.roadmap) {
+      for (const p of tier.puzzles) {
+        if (solved.has(p.id)) {
+          solvedCount++;
+          if (p.rating > maxSolvedRating) maxSolvedRating = p.rating;
+        }
+        themeCounts.set(p.theme, (themeCounts.get(p.theme) || 0) + 1);
+      }
+    }
+
+    // Render theme filter chips
+    const chipsEl = $("themeFilterChips");
+    chipsEl.innerHTML = "";
+    const allChip = document.createElement("button");
+    allChip.className = `filter-chip ${state.puzzleThemeFilter === "all" ? "active" : ""}`;
+    allChip.textContent = `${t("allThemes")} (${total})`;
+    allChip.addEventListener("click", () => {
+      Sound.click();
+      state.puzzleThemeFilter = "all";
+      renderRoadmap();
+    });
+    chipsEl.appendChild(allChip);
+
+    for (const [theme, count] of [...themeCounts.entries()].sort((a, b) => b[1] - a[1])) {
+      const chip = document.createElement("button");
+      chip.className = `filter-chip ${state.puzzleThemeFilter === theme ? "active" : ""}`;
+      chip.textContent = `${theme} (${count})`;
+      chip.addEventListener("click", () => {
+        Sound.click();
+        state.puzzleThemeFilter = theme;
+        renderRoadmap();
+      });
+      chipsEl.appendChild(chip);
+    }
+
     const grid = $("roadmapTiersGrid");
     grid.innerHTML = "";
 
     for (const tier of state.roadmap) {
       const tierSolved = tier.puzzles.filter((p) => solved.has(p.id)).length;
-      solvedCount += tierSolved;
-      for (const p of tier.puzzles) {
-        if (solved.has(p.id) && p.rating > maxSolvedRating) maxSolvedRating = p.rating;
-      }
+      const filtered = tier.puzzles.filter((p) => {
+        if (state.puzzleThemeFilter !== "all" && p.theme !== state.puzzleThemeFilter) return false;
+        if (state.puzzleHideSolved && solved.has(p.id)) return false;
+        return true;
+      });
+
+      const isExpanded = state.expandedTiers.has(tier.id) || state.puzzleThemeFilter !== "all";
+      const visible = isExpanded ? filtered : filtered.slice(0, 8);
 
       const card = document.createElement("div");
       card.className = `tier-card ${tierSolved === tier.puzzles.length && tier.puzzles.length > 0 ? "tier-complete" : ""}`;
@@ -964,7 +1020,7 @@
         <div class="tier-head">
           <div>
             <div class="tier-title">${escapeHtml(tierName)}</div>
-            <div class="tier-desc">${escapeHtml(tierDesc)}</div>
+            <div class="tier-desc">${escapeHtml(tierDesc)} · ${tierSolved}/${tier.puzzles.length}</div>
           </div>
           <span class="elo-pill">${tier.minElo}–${tier.maxElo}</span>
         </div>
@@ -975,19 +1031,41 @@
       `;
 
       const listEl = card.querySelector(".tier-puzzles");
-      for (const p of tier.puzzles) {
-        const isDone = solved.has(p.id);
-        const btn = document.createElement("button");
-        btn.className = `puzzle-chip ${isDone ? "solved" : ""}`;
-        btn.innerHTML = `
-          <div>
-            <div class="puzzle-chip-title">${escapeHtml(state.lang === "fa" ? p.titleFa : p.titleEn)}</div>
-            <div class="puzzle-chip-meta">Elo ${p.rating} · ${escapeHtml(p.theme)}</div>
-          </div>
-          <span class="puzzle-check">${isDone ? "✓" : ""}</span>
-        `;
-        btn.addEventListener("click", () => openPuzzleById(p.id));
-        listEl.appendChild(btn);
+      if (!visible.length) {
+        const empty = document.createElement("div");
+        empty.className = "muted";
+        empty.style.gridColumn = "1 / -1";
+        empty.style.fontSize = "0.82rem";
+        empty.textContent = t("noFilterMatches");
+        listEl.appendChild(empty);
+      } else {
+        for (const p of visible) {
+          const isDone = solved.has(p.id);
+          const btn = document.createElement("button");
+          btn.className = `puzzle-chip ${isDone ? "solved" : ""}`;
+          btn.innerHTML = `
+            <div>
+              <div class="puzzle-chip-title">${escapeHtml(state.lang === "fa" ? p.titleFa : p.titleEn)}</div>
+              <div class="puzzle-chip-meta">Elo ${p.rating} · ${escapeHtml(p.theme)}</div>
+            </div>
+            <span class="puzzle-check">${isDone ? "✓" : ""}</span>
+          `;
+          btn.addEventListener("click", () => openPuzzleById(p.id));
+          listEl.appendChild(btn);
+        }
+      }
+
+      if (filtered.length > 8 && state.puzzleThemeFilter === "all") {
+        const toggleBtn = document.createElement("button");
+        toggleBtn.className = "btn btn-ghost btn-xs tier-expand-btn";
+        toggleBtn.textContent = isExpanded ? t("showLess") : t("showAllCount", { count: filtered.length });
+        toggleBtn.addEventListener("click", () => {
+          Sound.click();
+          if (state.expandedTiers.has(tier.id)) state.expandedTiers.delete(tier.id);
+          else state.expandedTiers.add(tier.id);
+          renderRoadmap();
+        });
+        card.appendChild(toggleBtn);
       }
 
       grid.appendChild(card);
@@ -1821,6 +1899,20 @@
       renderPuzzleBoard();
     });
     $("puzzleNextBtn").addEventListener("click", openNextRoadmapPuzzle);
+    $("hideSolvedChk").addEventListener("change", (e) => {
+      state.puzzleHideSolved = !!e.target.checked;
+      renderRoadmap();
+    });
+    $("randomPuzzleBtn").addEventListener("click", () => {
+      Sound.click();
+      const solved = getSolvedSet();
+      const pool = state.roadmap
+        .flatMap((tr) => tr.puzzles)
+        .filter((p) => (state.puzzleThemeFilter === "all" || p.theme === state.puzzleThemeFilter) && !solved.has(p.id));
+      const fallback = state.roadmap.flatMap((tr) => tr.puzzles);
+      const list = pool.length ? pool : fallback;
+      if (list.length) openPuzzleById(list[Math.floor(Math.random() * list.length)].id);
+    });
 
     $("timePresets").addEventListener("click", (e) => {
       const btn = e.target.closest(".preset");

@@ -240,13 +240,25 @@ await TestAsync("Redis RESP2 protocol encode/decode round-trip", async () =>
         "RESP decode mismatch");
 });
 
-await TestAsync("All 24 roadmap puzzles have 100% legal solution lines", () =>
+await TestAsync("All 240 roadmap puzzles have 100% legal solution lines & clean FENs", () =>
 {
     var svc = new PuzzleService();
+    Assert(PuzzleService.AllPuzzles.Count >= 240, $"Expected >=240 puzzles, got {PuzzleService.AllPuzzles.Count}");
     var errors = new List<string>();
+    var seenIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
     foreach (var p in PuzzleService.AllPuzzles)
     {
+        if (!seenIds.Add(p.Id)) errors.Add($"Duplicate ID: {p.Id}");
+        var ranks = p.Fen.Split(' ')[0].Split('/');
+        if (ranks[0].Contains('p', StringComparison.OrdinalIgnoreCase) || ranks[7].Contains('p', StringComparison.OrdinalIgnoreCase))
+            errors.Add($"{p.Id}: pawn on rank 1 or 8 in FEN {p.Fen}");
+
         var b = ChessBoard.FromFen(p.Fen);
+        if (b.FindKing(PieceColor.White) < 0 || b.FindKing(PieceColor.Black) < 0)
+            errors.Add($"{p.Id}: missing king");
+        if (b.IsKingInCheck(b.SideToMove.Opposite()))
+            errors.Add($"{p.Id}: opponent already in check");
+
         for (int i = 0; i < p.SolutionUci.Length; i++)
         {
             var uci = p.SolutionUci[i];
@@ -261,7 +273,10 @@ await TestAsync("All 24 roadmap puzzles have 100% legal solution lines", () =>
             }
         }
     }
-    Assert(errors.Count == 0, string.Join(" | ", errors));
+    Assert(errors.Count == 0, string.Join(" | ", errors.Take(10)));
+
+    var roadmap = svc.GetRoadmap();
+    Assert(roadmap.Count == 6 && roadmap.All(t => t.Puzzles.Count == 40), "Expected 6 tiers with 40 puzzles each");
 
     var daily1 = svc.GetDailyPuzzle(new DateOnly(2026, 12, 28));
     var daily2 = svc.GetDailyPuzzle(new DateOnly(2026, 12, 28));
